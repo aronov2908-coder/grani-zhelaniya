@@ -63,3 +63,36 @@ function profile(){
 s=s.replace("window.nativeBack=",insert+"\nwindow.nativeBack=",1)
 p.write_text(s,encoding="utf-8")
 g=Path("project/app/build.gradle");v=g.read_text();g.write_text(v.replace("versionCode 1; versionName '0.1.0'","versionCode 2; versionName '0.2.0'"))
+
+# Forest art is an optional bundle until the user uploads it.
+import zipfile
+art=Path("forest-art.zip")
+if art.exists():
+    with zipfile.ZipFile(art) as z:
+        for name in z.namelist():
+            if name in {f"forest/{i:02}.jpg" for i in range(16)}:
+                dest=Path("project/app/src/main/assets")/name
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_bytes(z.read(name))
+    assert all(Path(f"project/app/src/main/assets/forest/{i:02}.jpg").exists() for i in range(16))
+# Serve the bundled JPEGs through the existing safe HTTPS asset origin.
+java=Path("project/app/src/main/java/ru/grani/zhelaniya/MainActivity.java")
+j=java.read_text(encoding="utf-8")
+needle='Uri u=r.getUrl(); if(HOST.equals(u.getHost())'
+replacement='Uri u=r.getUrl(); if(HOST.equals(u.getHost()) && u.getPath()!=null && u.getPath().matches("/forest/[0-9]{2}\\\\.jpg")) { try { return new WebResourceResponse("image/jpeg",null,getAssets().open(u.getPath().substring(1))); } catch(IOException e){ return null; } } if(HOST.equals(u.getHost())'
+assert needle in j
+java.write_text(j.replace(needle,replacement,1),encoding="utf-8")
+# Keep newer bundled revisions over stale downloads, while retaining save-compatible version IDs.
+s=p.read_text(encoding="utf-8")
+s=s.replace("for(let s of db.catalog?.stories||[])m.set(s.id,s)","for(let s of db.catalog?.stories||[]){let old=m.get(s.id);if(!old||(s.revision||0)>=(old.revision||0))m.set(s.id,s)}")
+s=s.replace("card.append(art(active,n.place,n.image))","card.append(art(active,n.place,n.imagesByPlayer?.[st.stats['Алина']>=1?'Алина':'Максим']||n.image))")
+s=s.replace("let i=el('img');i.src=u.href;i.alt='';","let i=el('img');i.src=u.href;i.alt=label;i.decoding='async';")
+s=s.replace("</style>", """
+.scene .art{height:clamp(280px,57vh,640px)}
+.art img{object-fit:cover;object-position:center}
+.scene .art img{animation:forestCinematic 15s ease-in-out infinite alternate}
+@keyframes forestCinematic{from{transform:scale(1)}to{transform:scale(1.055) translateY(-0.7%)}}
+@media(prefers-reduced-motion:reduce){.scene .art img{animation:none}}
+</style>""",1)
+p.write_text(s,encoding="utf-8")
+g=Path("project/app/build.gradle");v=g.read_text();g.write_text(v.replace("versionCode 2; versionName '0.2.0'","versionCode 3; versionName '0.3.0'"))
