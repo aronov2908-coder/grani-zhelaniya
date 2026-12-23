@@ -66,15 +66,15 @@ g=Path("project/app/build.gradle");v=g.read_text();g.write_text(v.replace("versi
 
 # Forest art is an optional bundle until the user uploads it.
 import zipfile
-art=Path("forest-art.zip")
+art=Path("forest-art-v2.zip")
 if art.exists():
     with zipfile.ZipFile(art) as z:
         for name in z.namelist():
-            if name in {f"forest/{i:02}.jpg" for i in range(16)}:
+            if name in {f"forest/{i:02}.jpg" for i in range(41)}:
                 dest=Path("project/app/src/main/assets")/name
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 dest.write_bytes(z.read(name))
-    assert all(Path(f"project/app/src/main/assets/forest/{i:02}.jpg").exists() for i in range(16))
+    assert all(Path(f"project/app/src/main/assets/forest/{i:02}.jpg").exists() for i in range(41))
 # Serve the bundled JPEGs through the existing safe HTTPS asset origin.
 java=Path("project/app/src/main/java/ru/grani/zhelaniya/MainActivity.java")
 j=java.read_text(encoding="utf-8")
@@ -96,3 +96,36 @@ s=s.replace("</style>", """
 </style>""",1)
 p.write_text(s,encoding="utf-8")
 g=Path("project/app/build.gradle");v=g.read_text();g.write_text(v.replace("versionCode 2; versionName '0.2.0'","versionCode 3; versionName '0.3.0'"))
+
+# Final illustrated release: use actual artwork, speaker portraits and an act indicator.
+s=p.read_text(encoding="utf-8")
+s=s.replace("card.append(art(active,n.place,n.imagesByPlayer?.[st.stats['Алина']>=1?'Алина':'Максим']||n.image))","card.append(art(active,n.place,n.imagesByPlayer?.[st.stats['Героиня']>=1?'Алина':'Максим']||n.image))")
+# Migrate protagonist flags from old save history rather than romance scores.
+s=s.replace("structuredClone(old.state):fresh(active);save();setScreen('play')","structuredClone(old.state):fresh(active);if(active.id==='forest-watches'){let wasA=st.seen.includes('intro0')||st.history.some(h=>h.node==='intro0'),wasM=st.seen.includes('intro1')||st.history.some(h=>h.node==='intro1');if(!st.stats['Героиня']&&!st.stats['Герой']){st.stats['Героиня']=wasA?1:0;st.stats['Герой']=wasM?1:0}}save();setScreen('play')")
+# Avoid quadratic save size: store the prior seen length and reconstruct on undo.
+s=s.replace("seen:[...st.seen],note:st.note","seenLength:st.seen.length,note:st.note")
+s=s.replace("seen:h.seen,note:h.note","seen:h.seen||st.seen.slice(0,h.seenLength),note:h.note")
+s=s.replace("for(let [k,v] of Object.entries(st.stats)){let r=", "for(let [k,v] of Object.entries(st.stats)){if(k==='Герой'||k==='Героиня')continue;let r=")
+# Use speaker headshots from the illustrated cast; preserve the exact existing dialogue text.
+s=s.replace("add(line,el('div',l[0],'speaker'),el('p',l[1]));p.append(line)", """if(active.id==='forest-watches'){const portraits={'Алина':32,'Максим':33,'Соня':34,'Лера':35,'Кира':36,'Даня':37,'Илья':38,'Ника':39,'Безликий':40};let id=portraits[l[0]];if(id!==undefined){let avatar=el('img');avatar.className='speakerpic';avatar.alt=l[0];avatar.src='https://appassets.androidplatform.net/forest/'+id+'.jpg';avatar.onerror=()=>avatar.remove();line.append(avatar);line.classList.add('portraitline')}}let words=el('div','','words');add(words,el('div',l[0],'speaker'),el('p',l[1]));line.append(words);p.append(line)""")
+s=s.replace("let card=el('article','','card scene'),p=el('div','','pad');","let card=el('article','','card scene'),p=el('div','','pad');if(active.id==='forest-watches'){let id=st.node.match(/s(\\d+)/),i=id?Number(id[1]):st.done?14:0;let act=i<=2?'I · Вход в лес':i<=5?'II · Лесничество':i<=8?'III · Голоса в тумане':i<=11?'IV · Тайна хранителя':'V · Рассвет';main.append(el('div',act,'actlabel'));card.classList.add(/гроз|дожд|промок/i.test(n.place)?'storm':'forestscene')}")
+s=s.replace("b.disabled=!ok;choices.append(b)","b.disabled=!ok;if(active.id==='forest-watches'&&st.node==='start'){let pic=el('img');pic.className='heropic';pic.src='https://appassets.androidplatform.net/forest/'+(c.effects['Героиня']?32:33)+'.jpg';pic.alt='';b.prepend(pic);b.classList.add('herochoice')}choices.append(b)")
+s=s.replace("</style>", """
+.actlabel{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#e5b3cf;margin:12px 0 7px}
+.line.portraitline{display:flex;align-items:flex-start;gap:12px}
+.speakerpic{width:62px;height:62px;flex:0 0 62px;object-fit:cover;border-radius:12px;border:1px solid #ca92b8}
+.words{min-width:0;flex:1}
+.words p{margin:4px 0 0;line-height:1.55}
+.herochoice{display:flex!important;align-items:center;text-align:left;gap:14px;padding:10px!important}
+.heropic{width:84px;height:84px;object-fit:cover;border-radius:12px}
+.forestscene .art:after,.storm .art:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:2;clip-path:none;background:radial-gradient(ellipse at 30% 90%,#8caebd44,transparent 55%);animation:fogDrift 11s ease-in-out infinite alternate}
+.storm .art:after{background:repeating-linear-gradient(108deg,transparent 0 24px,#b6d6ef38 25px 26px,transparent 27px 43px);animation:rainDrift .8s linear infinite}
+@keyframes fogDrift{from{transform:translateX(-8%);opacity:.2}to{transform:translateX(10%);opacity:.8}}
+@keyframes rainDrift{from{background-position:0 0}to{background-position:-80px 120px}}
+.scene .pad{background:linear-gradient(180deg,#302139,#21172b)}
+.scene .choices button{border:1px solid #b48cab88;background:linear-gradient(140deg,#49334e,#302039);border-radius:16px;padding:14px 16px}
+.scene .choices button:disabled{opacity:.42}
+@media(prefers-reduced-motion:reduce){.forestscene .art:after,.storm .art:after{animation:none}}
+</style>""",1)
+p.write_text(s,encoding="utf-8")
+g=Path("project/app/build.gradle");v=g.read_text();g.write_text(v.replace("versionCode 3; versionName '0.3.0'","versionCode 4; versionName '0.4.0'"))
