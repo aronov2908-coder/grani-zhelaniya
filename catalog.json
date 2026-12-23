@@ -777,7 +777,7 @@
       "version": 1,
       "title": "Лес, который смотрит",
       "tag": "Хоррор · Мистика · Романтика",
-      "description": "Сезон 1 · Нулевая тропа. Восемь взрослых друзей, заколдованный лес, семь возможных связей в команде и хранитель Матвей. Расширенная глава с выбором главного героя и четырьмя финалами.",
+      "description": "Сезон 1 · Нулевая тропа. Восемь взрослых друзей, заколдованный лес, выбор Алины или Максима, 4 общих финала и 8 личных эпилогов.",
       "theme": "forest",
       "start": "start",
       "stats": {
@@ -793,7 +793,9 @@
         "Даня": 0,
         "Илья": 0,
         "Ника": 0,
-        "Безликий": 0
+        "Безликий": 0,
+        "Героиня": 0,
+        "Герой": 0
       },
       "characters": [
         {
@@ -857,7 +859,8 @@
               "to": "intro0",
               "effects": {
                 "Алина": 1,
-                "Улики": 1
+                "Улики": 1,
+                "Героиня": 1
               },
               "note": "Ты выбрала Алину."
             },
@@ -866,7 +869,8 @@
               "to": "intro1",
               "effects": {
                 "Максим": 1,
-                "Команда": 1
+                "Команда": 1,
+                "Герой": 1
               },
               "note": "Ты выбрал Максима."
             }
@@ -2346,6 +2350,88 @@
                 "Безликий": 5,
                 "Связь с лесом": 3
               }
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Соня",
+              "to": "romend0",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Соня": 7
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Илья",
+              "to": "romend1",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Илья": 7
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Лера",
+              "to": "romend2",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Лера": 7
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Кира",
+              "to": "romend3",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Кира": 7
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Даня",
+              "to": "romend4",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Даня": 7
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Ника",
+              "to": "romend5",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Ника": 7
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Алина",
+              "to": "romend6",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Алина": 3,
+                "Герой": 1
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
+            },
+            {
+              "text": "Выйти вместе со всеми и признаться: Максим",
+              "to": "romend7",
+              "effects": {},
+              "requires": {
+                "Команда": 12,
+                "Максим": 3,
+                "Героиня": 1
+              },
+              "note": "Команда возвращается; открыт личный эпилог."
             },
             {
               "text": "Спастись через открывшийся проход",
@@ -3987,7 +4073,7 @@
               },
               "note": "Алина +2",
               "requires": {
-                "Максим": 1
+                "Герой": 1
               }
             },
             {
@@ -3998,7 +4084,7 @@
               },
               "note": "Максим +2",
               "requires": {
-                "Алина": 1
+                "Героиня": 1
               }
             },
             {
@@ -5765,7 +5851,7 @@
         },
         "zs3_1_0": {
           "place": "Плед у окна",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -5776,7 +5862,7 @@
         },
         "zs3_1_1": {
           "place": "Плед у окна",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -5787,7 +5873,7 @@
         },
         "zs3_1_2": {
           "place": "Плед у окна",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -5798,7 +5884,7 @@
         },
         "zs3_1_b0": {
           "place": "Плед у окна · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -5809,7 +5895,7 @@
         },
         "zs3_1_b1": {
           "place": "Плед у окна · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -5820,7 +5906,7 @@
         },
         "zs3_1_b2": {
           "place": "Плед у окна · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -5831,7 +5917,7 @@
         },
         "zs3_1_3": {
           "place": "Плед у окна",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -5969,7 +6055,7 @@
         },
         "zs3_3_0": {
           "place": "Свет фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -5980,7 +6066,7 @@
         },
         "zs3_3_1": {
           "place": "Свет фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Ника",
@@ -5991,7 +6077,7 @@
         },
         "zs3_3_2": {
           "place": "Свет фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6002,7 +6088,7 @@
         },
         "zs3_3_b0": {
           "place": "Свет фонаря · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -6013,7 +6099,7 @@
         },
         "zs3_3_b1": {
           "place": "Свет фонаря · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Ника",
@@ -6024,7 +6110,7 @@
         },
         "zs3_3_b2": {
           "place": "Свет фонаря · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6035,7 +6121,7 @@
         },
         "zs3_3_3": {
           "place": "Свет фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6581,7 +6667,7 @@
         },
         "zs5_1_0": {
           "place": "Разговор у воды",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -6592,7 +6678,7 @@
         },
         "zs5_1_1": {
           "place": "Разговор у воды",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -6603,7 +6689,7 @@
         },
         "zs5_1_2": {
           "place": "Разговор у воды",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6614,7 +6700,7 @@
         },
         "zs5_1_b0": {
           "place": "Разговор у воды · последствие",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -6625,7 +6711,7 @@
         },
         "zs5_1_b1": {
           "place": "Разговор у воды · последствие",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -6636,7 +6722,7 @@
         },
         "zs5_1_b2": {
           "place": "Разговор у воды · последствие",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6647,7 +6733,7 @@
         },
         "zs5_1_3": {
           "place": "Разговор у воды",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6887,7 +6973,7 @@
         },
         "zs6_0_0": {
           "place": "Танец у фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -6898,7 +6984,7 @@
         },
         "zs6_0_1": {
           "place": "Танец у фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -6909,7 +6995,7 @@
         },
         "zs6_0_2": {
           "place": "Танец у фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -6920,7 +7006,7 @@
         },
         "zs6_0_b0": {
           "place": "Танец у фонаря · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -6931,7 +7017,7 @@
         },
         "zs6_0_b1": {
           "place": "Танец у фонаря · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -6942,7 +7028,7 @@
         },
         "zs6_0_b2": {
           "place": "Танец у фонаря · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6953,7 +7039,7 @@
         },
         "zs6_0_3": {
           "place": "Танец у фонаря",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -6989,7 +7075,7 @@
         },
         "zs6_1_0": {
           "place": "Чужие ожидания",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -7000,7 +7086,7 @@
         },
         "zs6_1_1": {
           "place": "Чужие ожидания",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -7011,7 +7097,7 @@
         },
         "zs6_1_2": {
           "place": "Чужие ожидания",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -7022,7 +7108,7 @@
         },
         "zs6_1_b0": {
           "place": "Чужие ожидания · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -7033,7 +7119,7 @@
         },
         "zs6_1_b1": {
           "place": "Чужие ожидания · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -7044,7 +7130,7 @@
         },
         "zs6_1_b2": {
           "place": "Чужие ожидания · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Ника",
@@ -7055,7 +7141,7 @@
         },
         "zs6_1_3": {
           "place": "Чужие ожидания",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -7091,7 +7177,7 @@
         },
         "zs6_2_0": {
           "place": "Огонь и разговор о любви",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -7102,7 +7188,7 @@
         },
         "zs6_2_1": {
           "place": "Огонь и разговор о любви",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Даня",
@@ -7113,7 +7199,7 @@
         },
         "zs6_2_2": {
           "place": "Огонь и разговор о любви",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -7124,7 +7210,7 @@
         },
         "zs6_2_b0": {
           "place": "Огонь и разговор о любви · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -7135,7 +7221,7 @@
         },
         "zs6_2_b1": {
           "place": "Огонь и разговор о любви · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Даня",
@@ -7146,7 +7232,7 @@
         },
         "zs6_2_b2": {
           "place": "Огонь и разговор о любви · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Лера",
@@ -7157,7 +7243,7 @@
         },
         "zs6_2_3": {
           "place": "Огонь и разговор о любви",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -7193,7 +7279,7 @@
         },
         "zs6_3_0": {
           "place": "Последняя конфета",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -7204,7 +7290,7 @@
         },
         "zs6_3_1": {
           "place": "Последняя конфета",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -7215,7 +7301,7 @@
         },
         "zs6_3_2": {
           "place": "Последняя конфета",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Алина",
@@ -7226,7 +7312,7 @@
         },
         "zs6_3_b0": {
           "place": "Последняя конфета · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -7237,7 +7323,7 @@
         },
         "zs6_3_b1": {
           "place": "Последняя конфета · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -7248,7 +7334,7 @@
         },
         "zs6_3_b2": {
           "place": "Последняя конфета · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -7259,7 +7345,7 @@
         },
         "zs6_3_3": {
           "place": "Последняя конфета",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8519,7 +8605,7 @@
         },
         "zs10_0_0": {
           "place": "Ночь без шуток",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Даня",
@@ -8530,7 +8616,7 @@
         },
         "zs10_0_1": {
           "place": "Ночь без шуток",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -8541,7 +8627,7 @@
         },
         "zs10_0_2": {
           "place": "Ночь без шуток",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8552,7 +8638,7 @@
         },
         "zs10_0_b0": {
           "place": "Ночь без шуток · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Даня",
@@ -8563,7 +8649,7 @@
         },
         "zs10_0_b1": {
           "place": "Ночь без шуток · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -8574,7 +8660,7 @@
         },
         "zs10_0_b2": {
           "place": "Ночь без шуток · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Кира",
@@ -8585,7 +8671,7 @@
         },
         "zs10_0_3": {
           "place": "Ночь без шуток",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8621,7 +8707,7 @@
         },
         "zs10_1_0": {
           "place": "Разговор о свидании",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -8632,7 +8718,7 @@
         },
         "zs10_1_1": {
           "place": "Разговор о свидании",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -8643,7 +8729,7 @@
         },
         "zs10_1_2": {
           "place": "Разговор о свидании",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8654,7 +8740,7 @@
         },
         "zs10_1_b0": {
           "place": "Разговор о свидании · последствие",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -8665,7 +8751,7 @@
         },
         "zs10_1_b1": {
           "place": "Разговор о свидании · последствие",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -8676,7 +8762,7 @@
         },
         "zs10_1_b2": {
           "place": "Разговор о свидании · последствие",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8687,7 +8773,7 @@
         },
         "zs10_1_3": {
           "place": "Разговор о свидании",
-          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8723,7 +8809,7 @@
         },
         "zs10_2_0": {
           "place": "У костра с Лерой",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -8734,7 +8820,7 @@
         },
         "zs10_2_1": {
           "place": "У костра с Лерой",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8745,7 +8831,7 @@
         },
         "zs10_2_2": {
           "place": "У костра с Лерой",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -8756,7 +8842,7 @@
         },
         "zs10_2_b0": {
           "place": "У костра с Лерой · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -8767,7 +8853,7 @@
         },
         "zs10_2_b1": {
           "place": "У костра с Лерой · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -8778,7 +8864,7 @@
         },
         "zs10_2_b2": {
           "place": "У костра с Лерой · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -8789,7 +8875,7 @@
         },
         "zs10_2_3": {
           "place": "У костра с Лерой",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8825,7 +8911,7 @@
         },
         "zs10_3_0": {
           "place": "Огонёк над травой",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Ника",
@@ -8836,7 +8922,7 @@
         },
         "zs10_3_1": {
           "place": "Огонёк над травой",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Даня",
@@ -8847,7 +8933,7 @@
         },
         "zs10_3_2": {
           "place": "Огонёк над травой",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -8858,7 +8944,7 @@
         },
         "zs10_3_b0": {
           "place": "Огонёк над травой · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Алина",
@@ -8869,7 +8955,7 @@
         },
         "zs10_3_b1": {
           "place": "Огонёк над травой · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -8880,7 +8966,7 @@
         },
         "zs10_3_b2": {
           "place": "Огонёк над травой · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -8891,7 +8977,7 @@
         },
         "zs10_3_3": {
           "place": "Огонёк над травой",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -9335,7 +9421,7 @@
         },
         "zs12_0_0": {
           "place": "После грозы",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -9346,7 +9432,7 @@
         },
         "zs12_0_1": {
           "place": "После грозы",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Ника",
@@ -9357,7 +9443,7 @@
         },
         "zs12_0_2": {
           "place": "После грозы",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -9368,7 +9454,7 @@
         },
         "zs12_0_b0": {
           "place": "После грозы · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Лера",
@@ -9379,7 +9465,7 @@
         },
         "zs12_0_b1": {
           "place": "После грозы · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Ника",
@@ -9390,7 +9476,7 @@
         },
         "zs12_0_b2": {
           "place": "После грозы · последствие",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -9401,7 +9487,7 @@
         },
         "zs12_0_3": {
           "place": "После грозы",
-          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -9437,7 +9523,7 @@
         },
         "zs12_1_0": {
           "place": "Соня и неснятый ролик",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -9448,7 +9534,7 @@
         },
         "zs12_1_1": {
           "place": "Соня и неснятый ролик",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -9459,7 +9545,7 @@
         },
         "zs12_1_2": {
           "place": "Соня и неснятый ролик",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -9470,7 +9556,7 @@
         },
         "zs12_1_b0": {
           "place": "Соня и неснятый ролик · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -9481,7 +9567,7 @@
         },
         "zs12_1_b1": {
           "place": "Соня и неснятый ролик · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Алина",
@@ -9492,7 +9578,7 @@
         },
         "zs12_1_b2": {
           "place": "Соня и неснятый ролик · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -9503,7 +9589,7 @@
         },
         "zs12_1_3": {
           "place": "Соня и неснятый ролик",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -9539,7 +9625,7 @@
         },
         "zs12_2_0": {
           "place": "Признание Ильи",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -9550,7 +9636,7 @@
         },
         "zs12_2_1": {
           "place": "Признание Ильи",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Даня",
@@ -9561,7 +9647,7 @@
         },
         "zs12_2_2": {
           "place": "Признание Ильи",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -9572,7 +9658,7 @@
         },
         "zs12_2_b0": {
           "place": "Признание Ильи · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -9583,7 +9669,7 @@
         },
         "zs12_2_b1": {
           "place": "Признание Ильи · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Кира",
@@ -9594,7 +9680,7 @@
         },
         "zs12_2_b2": {
           "place": "Признание Ильи · последствие",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Илья",
@@ -9605,7 +9691,7 @@
         },
         "zs12_2_3": {
           "place": "Признание Ильи",
-          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -10253,7 +10339,7 @@
         },
         "zs14_1_0": {
           "place": "Последнее обещание друзьям",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Максим",
@@ -10264,7 +10350,7 @@
         },
         "zs14_1_1": {
           "place": "Последнее обещание друзьям",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Алина",
@@ -10275,7 +10361,7 @@
         },
         "zs14_1_2": {
           "place": "Последнее обещание друзьям",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -10286,7 +10372,7 @@
         },
         "zs14_1_b0": {
           "place": "Последнее обещание друзьям · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Кира",
@@ -10297,7 +10383,7 @@
         },
         "zs14_1_b1": {
           "place": "Последнее обещание друзьям · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Соня",
@@ -10308,7 +10394,7 @@
         },
         "zs14_1_b2": {
           "place": "Последнее обещание друзьям · последствие",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -10319,7 +10405,7 @@
         },
         "zs14_1_3": {
           "place": "Последнее обещание друзьям",
-          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "lines": [
             [
               "Рассказчик",
@@ -10556,10 +10642,169 @@
               "note": "Связь с лесом +1"
             }
           ]
+        },
+        "romend0": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Соня",
+              "Давай начнём не с обещаний, а с завтрака. И ещё одного свидания, если ты хочешь."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Рыжий рассвет",
+          "imagesByPlayer": {
+            "Алина": "https://appassets.androidplatform.net/forest/24.jpg",
+            "Максим": "https://appassets.androidplatform.net/forest/25.jpg"
+          }
+        },
+        "romend1": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Илья",
+              "Я хочу, чтобы мы узнали друг друга за пределами этой ночи."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Там, где кончается туман",
+          "imagesByPlayer": {
+            "Алина": "https://appassets.androidplatform.net/forest/09.jpg"
+          }
+        },
+        "romend2": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Лера",
+              "Я не знаю, что будет дальше. Но сегодня я хочу быть рядом."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Тепло после грозы"
+        },
+        "romend3": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Кира",
+              "Я больше не хочу решать за двоих. Выберем следующую дорогу вместе."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Дорога на двоих"
+        },
+        "romend4": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Даня",
+              "В этот раз я не буду строить прогноз. Просто приглашу тебя на свидание."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Непредсказуемое завтра"
+        },
+        "romend5": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Ника",
+              "Я напишу о том, как люди вернули себе право выбирать. И о нас, если ты захочешь."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Новая легенда"
+        },
+        "romend6": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Алина",
+              "Карта больше не нужна. Но если захочешь, вместе придумаем маршрут на выходные."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Свет на капоте"
+        },
+        "romend7": {
+          "place": "Парковка · личный эпилог",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья выходят к дороге по общей верёвке. Все восемь на месте. После отдыха вы встречаетесь снова."
+            ],
+            [
+              "Максим",
+              "Я хочу увидеть тебя снова. Без камеры и без страшилок."
+            ],
+            [
+              "Рассказчик",
+              "Ты принимаешь приглашение. Оба свободны решать, каким будет ваше будущее."
+            ]
+          ],
+          "end": "Кадры без монтажа"
         }
       },
       "cover": "https://appassets.androidplatform.net/forest/00.jpg",
-      "revision": 3
+      "revision": 4
     },
     {
       "id": "tide-hotel",
