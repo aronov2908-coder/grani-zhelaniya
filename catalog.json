@@ -777,7 +777,7 @@
       "version": 1,
       "title": "Лес, который смотрит",
       "tag": "Хоррор · Мистика · Романтика",
-      "description": "Восемь взрослых друзей отправляются искать лесную легенду. Ночь превращается в испытание памяти, дружбы и любви. Глава 1 — Нулевая тропа, расширенное издание.",
+      "description": "Сезон 1 · Нулевая тропа. Восемь взрослых друзей, заколдованный лес, семь возможных связей в команде и хранитель Матвей. Расширенная глава с выбором главного героя и четырьмя финалами.",
       "theme": "forest",
       "start": "start",
       "stats": {
@@ -973,7 +973,7 @@
               "Я сохраню координаты парковки на бумаге."
             ]
           ],
-          "next": "s1",
+          "next": "zs0_0_0",
           "image": "https://appassets.androidplatform.net/forest/00.jpg"
         },
         "s0b1": {
@@ -988,7 +988,7 @@
               "Она вручает тебе запасной фонарик."
             ]
           ],
-          "next": "s1",
+          "next": "zs0_0_0",
           "image": "https://appassets.androidplatform.net/forest/00.jpg"
         },
         "s0b2": {
@@ -1003,7 +1003,7 @@
               "Начинать поход со ссоры — отличная идея."
             ]
           ],
-          "next": "s1",
+          "next": "zs0_0_0",
           "image": "https://appassets.androidplatform.net/forest/00.jpg"
         },
         "s1": {
@@ -1063,7 +1063,7 @@
               "Снимок остаётся в памяти камеры."
             ]
           ],
-          "next": "xs1_0",
+          "next": "zs1_0_0",
           "image": "https://appassets.androidplatform.net/forest/01.jpg"
         },
         "s1b1": {
@@ -1078,7 +1078,7 @@
               "Он отдаёт тебе копию."
             ]
           ],
-          "next": "xs1_0",
+          "next": "zs1_0_0",
           "image": "https://appassets.androidplatform.net/forest/01.jpg"
         },
         "s1b2": {
@@ -1093,7 +1093,7 @@
               "Шлагбаум исчезает из виду."
             ]
           ],
-          "next": "xs1_0",
+          "next": "zs1_0_0",
           "image": "https://appassets.androidplatform.net/forest/01.jpg"
         },
         "s2": {
@@ -1155,7 +1155,7 @@
               "Ставлю вторую метку, проверим направление."
             ]
           ],
-          "next": "s3",
+          "next": "zs2_0_0",
           "image": "https://appassets.androidplatform.net/forest/02.jpg"
         },
         "s2b1": {
@@ -1170,7 +1170,7 @@
               "Разборки потом."
             ]
           ],
-          "next": "s3",
+          "next": "zs2_0_0",
           "image": "https://appassets.androidplatform.net/forest/02.jpg"
         },
         "s2b2": {
@@ -1185,7 +1185,7 @@
               "Ты тоже это услышал?"
             ]
           ],
-          "next": "s3",
+          "next": "zs2_0_0",
           "image": "https://appassets.androidplatform.net/forest/02.jpg"
         },
         "s3": {
@@ -1247,7 +1247,7 @@
               "Ты соглашаешься, и она обнимает тебя. За окном медленно качаются ветки."
             ]
           ],
-          "next": "s4",
+          "next": "zs3_0_0",
           "image": "https://appassets.androidplatform.net/forest/03.jpg"
         },
         "s3b1": {
@@ -1262,7 +1262,7 @@
               "Вместе вы делаете запас сухих повязок."
             ]
           ],
-          "next": "s4",
+          "next": "zs3_0_0",
           "image": "https://appassets.androidplatform.net/forest/03.jpg"
         },
         "s3b2": {
@@ -1277,7 +1277,7 @@
               "На стекле проступает цифра девять."
             ]
           ],
-          "next": "s4",
+          "next": "zs3_0_0",
           "image": "https://appassets.androidplatform.net/forest/03.jpg"
         },
         "s4": {
@@ -1338,7 +1338,7 @@
               "На последнем имени чернила теплеют."
             ]
           ],
-          "next": "xs4_0",
+          "next": "zs4_0_0",
           "image": "https://appassets.androidplatform.net/forest/04.jpg"
         },
         "s4b1": {
@@ -1353,7 +1353,7 @@
               "Она признаётся, что боялась рассказать это раньше."
             ]
           ],
-          "next": "xs4_0",
+          "next": "zs4_0_0",
           "image": "https://appassets.androidplatform.net/forest/04.jpg"
         },
         "s4b2": {
@@ -1368,7 +1368,7 @@
               "Дневник остаётся на столе."
             ]
           ],
-          "next": "xs4_0",
+          "next": "zs4_0_0",
           "image": "https://appassets.androidplatform.net/forest/04.jpg"
         },
         "s5": {
@@ -1429,7 +1429,7 @@
               "Группа переходит ручей без потерь."
             ]
           ],
-          "next": "s6",
+          "next": "zs5_0_0",
           "image": "https://appassets.androidplatform.net/forest/05.jpg"
         },
         "s5b1": {
@@ -1444,7 +1444,7 @@
               "Не слушай отражение. Смотри на меня."
             ]
           ],
-          "next": "s6",
+          "next": "zs5_0_0",
           "image": "https://appassets.androidplatform.net/forest/05.jpg"
         },
         "s5b2": {
@@ -1459,7 +1459,7 @@
               "Ты переходишь по её следам."
             ]
           ],
-          "next": "s6",
+          "next": "zs5_0_0",
           "image": "https://appassets.androidplatform.net/forest/05.jpg"
         },
         "s6": {
@@ -1522,7 +1522,7 @@
               "Вы целуетесь под мягким светом фонаря, затем возвращаетесь к друзьям."
             ]
           ],
-          "next": "s7",
+          "next": "zs6_0_0",
           "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "imagesByPlayer": {
             "Алина": "https://appassets.androidplatform.net/forest/08.jpg",
@@ -1541,7 +1541,7 @@
               "Он протягивает ладонь; ты принимаешь её."
             ]
           ],
-          "next": "s7",
+          "next": "zs6_0_0",
           "image": "https://appassets.androidplatform.net/forest/06.jpg"
         },
         "s6b2": {
@@ -1556,7 +1556,7 @@
               "Тогда рассказываем самую дурацкую историю по кругу. Я первый."
             ]
           ],
-          "next": "s7",
+          "next": "zs6_0_0",
           "image": "https://appassets.androidplatform.net/forest/06.jpg"
         },
         "s7": {
@@ -1618,7 +1618,7 @@
               "Вы возвращаетесь к тропе вместе."
             ]
           ],
-          "next": "s8",
+          "next": "zs7_0_0",
           "image": "https://appassets.androidplatform.net/forest/01.jpg"
         },
         "s7b1": {
@@ -1633,7 +1633,7 @@
               "Я помню. Вы мои друзья."
             ]
           ],
-          "next": "s8",
+          "next": "zs7_0_0",
           "image": "https://appassets.androidplatform.net/forest/01.jpg"
         },
         "s7b2": {
@@ -1648,7 +1648,7 @@
               "Она вернулась. Это главное."
             ]
           ],
-          "next": "s8",
+          "next": "zs7_0_0",
           "image": "https://appassets.androidplatform.net/forest/01.jpg"
         },
         "s8": {
@@ -1710,7 +1710,7 @@
               "Это совпадает с дневником."
             ]
           ],
-          "next": "xs8_0",
+          "next": "zs8_0_0",
           "image": "https://appassets.androidplatform.net/forest/07.jpg"
         },
         "s8b1": {
@@ -1725,7 +1725,7 @@
               "Силуэт исчезает. На воде остаётся отражение каменного круга."
             ]
           ],
-          "next": "xs8_0",
+          "next": "zs8_0_0",
           "image": "https://appassets.androidplatform.net/forest/07.jpg"
         },
         "s8b2": {
@@ -1740,7 +1740,7 @@
               "Он рассказывает, что тоже связан правилами леса."
             ]
           ],
-          "next": "xs8_0",
+          "next": "zs8_0_0",
           "image": "https://appassets.androidplatform.net/forest/07.jpg"
         },
         "s9": {
@@ -1799,7 +1799,7 @@
               "Ты отвечаешь, что не нужно. Она берёт тебя за руку."
             ]
           ],
-          "next": "s10",
+          "next": "zs9_0_0",
           "image": "https://appassets.androidplatform.net/forest/11.jpg"
         },
         "s9b1": {
@@ -1814,7 +1814,7 @@
               "Вы договариваетесь разделить ответственность. Она улыбается впервые за ночь."
             ]
           ],
-          "next": "s10",
+          "next": "zs9_0_0",
           "image": "https://appassets.androidplatform.net/forest/11.jpg"
         },
         "s9b2": {
@@ -1829,7 +1829,7 @@
               "Вы отмечаете настоящую дверь мелом."
             ]
           ],
-          "next": "s10",
+          "next": "zs9_0_0",
           "image": "https://appassets.androidplatform.net/forest/11.jpg"
         },
         "s10": {
@@ -1894,7 +1894,7 @@
               "Ты соглашаешься. После короткого поцелуя он смеётся от смущения."
             ]
           ],
-          "next": "s11",
+          "next": "zs10_0_0",
           "image": "https://appassets.androidplatform.net/forest/06.jpg"
         },
         "s10b1": {
@@ -1909,7 +1909,7 @@
               "Вы обмениваетесь нежным поцелуем, услышав согласие друг друга."
             ]
           ],
-          "next": "s11",
+          "next": "zs10_0_0",
           "image": "https://appassets.androidplatform.net/forest/06.jpg",
           "imagesByPlayer": {
             "Алина": "https://appassets.androidplatform.net/forest/09.jpg"
@@ -1927,7 +1927,7 @@
               "Согласна. Каждому — свой участок работы."
             ]
           ],
-          "next": "s11",
+          "next": "zs10_0_0",
           "image": "https://appassets.androidplatform.net/forest/06.jpg"
         },
         "s11": {
@@ -1988,7 +1988,7 @@
               "Вы вместе преодолеваете обвал."
             ]
           ],
-          "next": "xs11_0",
+          "next": "zs11_0_0",
           "image": "https://appassets.androidplatform.net/forest/12.jpg"
         },
         "s11b1": {
@@ -2003,7 +2003,7 @@
               "Вы тратите время, но минуете опасность."
             ]
           ],
-          "next": "xs11_0",
+          "next": "zs11_0_0",
           "image": "https://appassets.androidplatform.net/forest/12.jpg"
         },
         "s11b2": {
@@ -2018,7 +2018,7 @@
               "Ты проверяешь каждый шаг и показываешь дорогу друзьям."
             ]
           ],
-          "next": "xs11_0",
+          "next": "zs11_0_0",
           "image": "https://appassets.androidplatform.net/forest/12.jpg"
         },
         "s12": {
@@ -2083,7 +2083,7 @@
               "Вы целуетесь, пока капли дождя падают с листьев."
             ]
           ],
-          "next": "s13",
+          "next": "zs12_0_0",
           "image": "https://appassets.androidplatform.net/forest/11.jpg"
         },
         "s12b1": {
@@ -2098,7 +2098,7 @@
               "Ты соглашаешься. Вы стоите рядом, пока затихает дождь."
             ]
           ],
-          "next": "s13",
+          "next": "zs12_0_0",
           "image": "https://appassets.androidplatform.net/forest/11.jpg"
         },
         "s12b2": {
@@ -2113,7 +2113,7 @@
               "Если понадобимся — мы рядом."
             ]
           ],
-          "next": "s13",
+          "next": "zs12_0_0",
           "image": "https://appassets.androidplatform.net/forest/11.jpg"
         },
         "s13": {
@@ -2173,7 +2173,7 @@
               "Ты наконец понимаешь происхождение проклятия."
             ]
           ],
-          "next": "s14",
+          "next": "zs13_0_0",
           "image": "https://appassets.androidplatform.net/forest/14.jpg"
         },
         "s13b1": {
@@ -2188,7 +2188,7 @@
               "Тропа впервые ведёт прямо."
             ]
           ],
-          "next": "s14",
+          "next": "zs13_0_0",
           "image": "https://appassets.androidplatform.net/forest/14.jpg"
         },
         "s13b2": {
@@ -2203,7 +2203,7 @@
               "Он отступает, оставляя вам свободную дорогу."
             ]
           ],
-          "next": "s14",
+          "next": "zs13_0_0",
           "image": "https://appassets.androidplatform.net/forest/14.jpg"
         },
         "s14": {
@@ -2269,7 +2269,7 @@
               "С твоего согласия он принимает твою ладонь. Вы договариваетесь встретиться снова только по взаимному желанию."
             ]
           ],
-          "next": "xs14_0",
+          "next": "zs14_0_0",
           "image": "https://appassets.androidplatform.net/forest/13.jpg"
         },
         "s14b1": {
@@ -2284,7 +2284,7 @@
               "Вы обнимаетесь и вместе возвращаетесь к группе."
             ]
           ],
-          "next": "xs14_0",
+          "next": "zs14_0_0",
           "image": "https://appassets.androidplatform.net/forest/13.jpg"
         },
         "s14b2": {
@@ -2299,7 +2299,7 @@
               "Теперь точно голосую за пиццу и гостиницу."
             ]
           ],
-          "next": "xs14_0",
+          "next": "zs14_0_0",
           "image": "https://appassets.androidplatform.net/forest/13.jpg"
         },
         "final": {
@@ -4436,10 +4436,6130 @@
             ]
           ],
           "next": "final"
+        },
+        "zs0_0_0": {
+          "place": "Последние минуты у машины",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Все телефоны заряжены? После десяти возвращаемся, даже если ролик не снят."
+            ]
+          ],
+          "next": "zs0_0_1"
+        },
+        "zs0_0_1": {
+          "place": "Последние минуты у машины",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Я согласен. Но давайте хотя бы одну нормальную заставку снимем."
+            ]
+          ],
+          "next": "zs0_0_2"
+        },
+        "zs0_0_2": {
+          "place": "Последние минуты у машины",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Сначала решим, как будем связываться, если потеряемся."
+            ]
+          ],
+          "next": "zs0_0_3"
+        },
+        "zs0_0_b0": {
+          "place": "Последние минуты у машины · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Три коротких свистка означают, что нужно собраться. Я раздам свистки."
+            ]
+          ],
+          "next": "zs0_1_0"
+        },
+        "zs0_0_b1": {
+          "place": "Последние минуты у машины · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Даня",
+              "На снимке видна вышка. По ней узнаем парковку."
+            ]
+          ],
+          "next": "zs0_1_0"
+        },
+        "zs0_0_b2": {
+          "place": "Последние минуты у машины · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Сохрани оригинал! Потом сравним наши лица до и после."
+            ]
+          ],
+          "next": "zs0_1_0"
+        },
+        "zs0_0_3": {
+          "place": "Последние минуты у машины",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Договориться о сигналах",
+              "to": "zs0_0_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Сфотографировать номер машины и ориентир",
+              "to": "zs0_0_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Сделать весёлое общее фото",
+              "to": "zs0_0_b2",
+              "effects": {
+                "Соня": 1
+              },
+              "note": "Соня +1"
+            }
+          ]
+        },
+        "zs0_1_0": {
+          "place": "Карта на капоте",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Лесничество закрылось задолго до появления интернет-легенды."
+            ]
+          ],
+          "next": "zs0_1_1"
+        },
+        "zs0_1_1": {
+          "place": "Карта на капоте",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Значит, история о Безликом может быть старше самого имени."
+            ]
+          ],
+          "next": "zs0_1_2"
+        },
+        "zs0_1_2": {
+          "place": "Карта на капоте",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "В каком направлении ближайший населённый пункт?"
+            ]
+          ],
+          "next": "zs0_1_3"
+        },
+        "zs0_1_b0": {
+          "place": "Карта на капоте · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Вот старая просека. Новая карта её не показывает."
+            ]
+          ],
+          "next": "zs0_2_0"
+        },
+        "zs0_1_b1": {
+          "place": "Карта на капоте · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Каждый увидит, где мы договорились остановиться."
+            ]
+          ],
+          "next": "zs0_2_0"
+        },
+        "zs0_1_b2": {
+          "place": "Карта на капоте · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Хранитель появляется там, где кто-то забыл дорогу домой."
+            ]
+          ],
+          "next": "zs0_2_0"
+        },
+        "zs0_1_3": {
+          "place": "Карта на капоте",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сверить старую и новую карты",
+              "to": "zs0_1_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Отметить общий маршрут",
+              "to": "zs0_1_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Расспросить о легенде",
+              "to": "zs0_1_b2",
+              "effects": {
+                "Ника": 1
+              },
+              "note": "Ника +1"
+            }
+          ]
+        },
+        "zs0_2_0": {
+          "place": "Вышка за шоссе",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Лера",
+              "В окнах вышки горит свет. Там могут быть люди."
+            ]
+          ],
+          "next": "zs0_2_1"
+        },
+        "zs0_2_1": {
+          "place": "Вышка за шоссе",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Даня",
+              "По карте она давно отключена от сети."
+            ]
+          ],
+          "next": "zs0_2_2"
+        },
+        "zs0_2_2": {
+          "place": "Вышка за шоссе",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Мы можем проверить её позже, если понадобится помощь."
+            ]
+          ],
+          "next": "zs0_2_3"
+        },
+        "zs0_2_b0": {
+          "place": "Вышка за шоссе · последствие",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Есть. Даже если связь исчезнет, координаты останутся."
+            ]
+          ],
+          "next": "zs0_3_0"
+        },
+        "zs0_2_b1": {
+          "place": "Вышка за шоссе · последствие",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Хорошо. Проверять будем только вместе."
+            ]
+          ],
+          "next": "zs0_3_0"
+        },
+        "zs0_2_b2": {
+          "place": "Вышка за шоссе · последствие",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Пока это лишь свет. Давайте не пугать друг друга заранее."
+            ]
+          ],
+          "next": "zs0_3_0"
+        },
+        "zs0_2_3": {
+          "place": "Вышка за шоссе",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Записать координаты вышки",
+              "to": "zs0_2_b0",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Договориться не разделяться",
+              "to": "zs0_2_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Предположить, что там кто-то следит",
+              "to": "zs0_2_b2",
+              "effects": {
+                "Страх": 1
+              },
+              "note": "Страх +1"
+            }
+          ]
+        },
+        "zs0_3_0": {
+          "place": "Перед первым шагом",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Кто вообще предложил такую поездку?"
+            ]
+          ],
+          "next": "zs0_3_1"
+        },
+        "zs0_3_1": {
+          "place": "Перед первым шагом",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Я рассказала легенду, Максим предложил снять ролик, а остальные согласились."
+            ]
+          ],
+          "next": "zs0_3_2"
+        },
+        "zs0_3_2": {
+          "place": "Перед первым шагом",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Если кто-то передумал, ещё не поздно сказать."
+            ]
+          ],
+          "next": "zs0_3_3"
+        },
+        "zs0_3_b0": {
+          "place": "Перед первым шагом · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Спасибо. Никто не должен оставаться из-за давления."
+            ]
+          ],
+          "next": "s1"
+        },
+        "zs0_3_b1": {
+          "place": "Перед первым шагом · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Ладно, хотя бы будет что вспомнить."
+            ]
+          ],
+          "next": "s1"
+        },
+        "zs0_3_b2": {
+          "place": "Перед первым шагом · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Алина",
+              "21:14. Сравним с часами, когда вернёмся."
+            ]
+          ],
+          "next": "s1"
+        },
+        "zs0_3_3": {
+          "place": "Перед первым шагом",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Подчеркнуть право уйти",
+              "to": "zs0_3_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Подбодрить друзей шуткой",
+              "to": "zs0_3_b1",
+              "effects": {
+                "Соня": 1
+              },
+              "note": "Соня +1"
+            },
+            {
+              "text": "Записать время входа",
+              "to": "zs0_3_b2",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            }
+          ]
+        },
+        "zs1_0_0": {
+          "place": "Знак на коре",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Он нарисован не краской. Дерево само изменило цвет."
+            ]
+          ],
+          "next": "zs1_0_1"
+        },
+        "zs1_0_1": {
+          "place": "Знак на коре",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Подсвети снизу. Линии идут по волокнам."
+            ]
+          ],
+          "next": "zs1_0_2"
+        },
+        "zs1_0_2": {
+          "place": "Знак на коре",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Это похоже на символ из семейной тетради."
+            ]
+          ],
+          "next": "zs1_0_3"
+        },
+        "zs1_0_b0": {
+          "place": "Знак на коре · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Точно. Теперь сможем проверить другие деревья."
+            ]
+          ],
+          "next": "zs1_1_0"
+        },
+        "zs1_0_b1": {
+          "place": "Знак на коре · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Хорошо. Только давай не будем делать выводов раньше времени."
+            ]
+          ],
+          "next": "zs1_1_0"
+        },
+        "zs1_0_b2": {
+          "place": "Знак на коре · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Отлично, теперь каждый знает, что искать."
+            ]
+          ],
+          "next": "zs1_1_0"
+        },
+        "zs1_0_3": {
+          "place": "Знак на коре",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Зарисовать знак",
+              "to": "zs1_0_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Предложить изучить тетрадь вместе",
+              "to": "zs1_0_b1",
+              "effects": {
+                "Илья": 1
+              },
+              "note": "Илья +1"
+            },
+            {
+              "text": "Позвать остальных посмотреть",
+              "to": "zs1_0_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs1_1_0": {
+          "place": "Холодный ручей",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Вода ледяная, хотя воздух тёплый."
+            ]
+          ],
+          "next": "zs1_1_1"
+        },
+        "zs1_1_1": {
+          "place": "Холодный ручей",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Температура здесь странная, но течение настоящее."
+            ]
+          ],
+          "next": "zs1_1_2"
+        },
+        "zs1_1_2": {
+          "place": "Холодный ручей",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Ника",
+              "У воды слышен чужой разговор."
+            ]
+          ],
+          "next": "zs1_1_3"
+        },
+        "zs1_1_b0": {
+          "place": "Холодный ручей · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Ручей уходит к старой дороге. Запомнили."
+            ]
+          ],
+          "next": "zs1_2_0"
+        },
+        "zs1_1_b1": {
+          "place": "Холодный ручей · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Спасибо, я уже нашла сухое место."
+            ]
+          ],
+          "next": "zs1_2_0"
+        },
+        "zs1_1_b2": {
+          "place": "Холодный ручей · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Шёпот повторяет слово «кордон», затем стихает."
+            ]
+          ],
+          "next": "zs1_2_0"
+        },
+        "zs1_1_3": {
+          "place": "Холодный ручей",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить направление течения",
+              "to": "zs1_1_b0",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Помочь Лере перебраться через камни",
+              "to": "zs1_1_b1",
+              "effects": {
+                "Лера": 1
+              },
+              "note": "Лера +1"
+            },
+            {
+              "text": "Прислушаться издалека",
+              "to": "zs1_1_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs1_2_0": {
+          "place": "Чужая машина",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Тут внедорожник с открытой дверью."
+            ]
+          ],
+          "next": "zs1_2_1"
+        },
+        "zs1_2_1": {
+          "place": "Чужая машина",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Не трогайте вещи, пока не убедимся, что человеку не нужна помощь."
+            ]
+          ],
+          "next": "zs1_2_2"
+        },
+        "zs1_2_2": {
+          "place": "Чужая машина",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Алина",
+              "На сиденье сухая пыль. Его оставили давно."
+            ]
+          ],
+          "next": "zs1_2_3"
+        },
+        "zs1_2_b0": {
+          "place": "Чужая машина · последствие",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Алина",
+              "На старом пропуске указан номер лесного участка."
+            ]
+          ],
+          "next": "zs1_3_0"
+        },
+        "zs1_2_b1": {
+          "place": "Чужая машина · последствие",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Никого рядом нет. Возвращаемся на тропу."
+            ]
+          ],
+          "next": "zs1_3_0"
+        },
+        "zs1_2_b2": {
+          "place": "Чужая машина · последствие",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Понимаю. Но теперь я буду смотреть под ноги."
+            ]
+          ],
+          "next": "zs1_3_0"
+        },
+        "zs1_2_3": {
+          "place": "Чужая машина",
+          "image": "https://appassets.androidplatform.net/forest/21.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Изучить видимые документы",
+              "to": "zs1_2_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Проверить окрестности вместе",
+              "to": "zs1_2_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Поспешить мимо машины",
+              "to": "zs1_2_b2",
+              "effects": {
+                "Страх": 1
+              },
+              "note": "Страх +1"
+            }
+          ]
+        },
+        "zs1_3_0": {
+          "place": "Старая граница",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "На карте участок помечен пунктиром."
+            ]
+          ],
+          "next": "zs1_3_1"
+        },
+        "zs1_3_1": {
+          "place": "Старая граница",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Пунктир означает не границу леса, а старую линию связи."
+            ]
+          ],
+          "next": "zs1_3_2"
+        },
+        "zs1_3_2": {
+          "place": "Старая граница",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Возможно, кордон был частью большой системы."
+            ]
+          ],
+          "next": "zs1_3_3"
+        },
+        "zs1_3_b0": {
+          "place": "Старая граница · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Позже проверим его в дневнике."
+            ]
+          ],
+          "next": "xs1_0"
+        },
+        "zs1_3_b1": {
+          "place": "Старая граница · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Если найдём столбы, они приведут нас к постройке."
+            ]
+          ],
+          "next": "xs1_0"
+        },
+        "zs1_3_b2": {
+          "place": "Старая граница · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Правильно. Отметку сделаем, но сейчас идём вместе."
+            ]
+          ],
+          "next": "xs1_0"
+        },
+        "zs1_3_3": {
+          "place": "Старая граница",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Запомнить номер участка",
+              "to": "zs1_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Обсудить назначение линии",
+              "to": "zs1_3_b1",
+              "effects": {
+                "Даня": 1
+              },
+              "note": "Даня +1"
+            },
+            {
+              "text": "Не сходить с общей тропы",
+              "to": "zs1_3_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs2_0_0": {
+          "place": "Дерево с двумя зарубками",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Я сделал зарубку только с одной стороны."
+            ]
+          ],
+          "next": "zs2_0_1"
+        },
+        "zs2_0_1": {
+          "place": "Дерево с двумя зарубками",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Алина",
+              "А теперь их две. Кто-то повторяет наши действия."
+            ]
+          ],
+          "next": "zs2_0_2"
+        },
+        "zs2_0_2": {
+          "place": "Дерево с двумя зарубками",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Соня",
+              "И делает это лучше, чем мы ведём канал."
+            ]
+          ],
+          "next": "zs2_0_3"
+        },
+        "zs2_0_b0": {
+          "place": "Дерево с двумя зарубками · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Вторая зеркальная. Лес копирует, а не наблюдает."
+            ]
+          ],
+          "next": "zs2_1_0"
+        },
+        "zs2_0_b1": {
+          "place": "Дерево с двумя зарубками · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Тогда используем записанные ориентиры."
+            ]
+          ],
+          "next": "zs2_1_0"
+        },
+        "zs2_0_b2": {
+          "place": "Дерево с двумя зарубками · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Кора на мгновение светится, затем замирает."
+            ]
+          ],
+          "next": "zs2_1_0"
+        },
+        "zs2_0_3": {
+          "place": "Дерево с двумя зарубками",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сравнить форму зарубок",
+              "to": "zs2_0_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Попросить больше ничего не отмечать",
+              "to": "zs2_0_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Ответить на знак собственной меткой",
+              "to": "zs2_0_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs2_1_0": {
+          "place": "Спор у развилки",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Нужно возвращаться к дороге."
+            ]
+          ],
+          "next": "zs2_1_1"
+        },
+        "zs2_1_1": {
+          "place": "Спор у развилки",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Если дорога снова замкнётся, мы просто потратим силы."
+            ]
+          ],
+          "next": "zs2_1_2"
+        },
+        "zs2_1_2": {
+          "place": "Спор у развилки",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Хватит спорить, кто прав. Выберите проверяемую гипотезу."
+            ]
+          ],
+          "next": "zs2_1_3"
+        },
+        "zs2_1_b0": {
+          "place": "Спор у развилки · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Десять минут проверяем тропу и возвращаемся."
+            ]
+          ],
+          "next": "zs2_2_0"
+        },
+        "zs2_1_b1": {
+          "place": "Спор у развилки · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Даня",
+              "По схеме заметим, если лес меняет направления."
+            ]
+          ],
+          "next": "zs2_2_0"
+        },
+        "zs2_1_b2": {
+          "place": "Спор у развилки · последствие",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Так мы только поделимся на лагеря. Давайте вернёмся к задаче."
+            ]
+          ],
+          "next": "zs2_2_0"
+        },
+        "zs2_1_3": {
+          "place": "Спор у развилки",
+          "image": "https://appassets.androidplatform.net/forest/16.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Предложить общее решение",
+              "to": "zs2_1_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Составить схему развилки",
+              "to": "zs2_1_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Поддержать только одну сторону спора",
+              "to": "zs2_1_b2",
+              "effects": {
+                "Команда": -1
+              },
+              "note": "Команда -1"
+            }
+          ]
+        },
+        "zs2_2_0": {
+          "place": "Камень без тени",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Свет от фонаря есть, а тени от камня нет."
+            ]
+          ],
+          "next": "zs2_2_1"
+        },
+        "zs2_2_1": {
+          "place": "Камень без тени",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "На старой схеме так отмечены выходы."
+            ]
+          ],
+          "next": "zs2_2_2"
+        },
+        "zs2_2_2": {
+          "place": "Камень без тени",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Мы пока не знаем, выходы куда."
+            ]
+          ],
+          "next": "zs2_2_3"
+        },
+        "zs2_2_b0": {
+          "place": "Камень без тени · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Это первый подтверждённый знак старой карты."
+            ]
+          ],
+          "next": "zs2_3_0"
+        },
+        "zs2_2_b1": {
+          "place": "Камень без тени · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Спасибо. Я боялась, что вы снова засмеётесь."
+            ]
+          ],
+          "next": "zs2_3_0"
+        },
+        "zs2_2_b2": {
+          "place": "Камень без тени · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Хорошо. Отметим его и продолжим."
+            ]
+          ],
+          "next": "zs2_3_0"
+        },
+        "zs2_2_3": {
+          "place": "Камень без тени",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Зафиксировать положение камня",
+              "to": "zs2_2_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Признать ценность её наблюдений",
+              "to": "zs2_2_b1",
+              "effects": {
+                "Ника": 2
+              },
+              "note": "Ника +2"
+            },
+            {
+              "text": "Пройти мимо вместе",
+              "to": "zs2_2_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs2_3_0": {
+          "place": "Вода, которая возвращается",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Лист плывёт вниз по ручью и через минуту появляется выше по течению."
+            ]
+          ],
+          "next": "zs2_3_1"
+        },
+        "zs2_3_1": {
+          "place": "Вода, которая возвращается",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Так не бывает. Значит, повторяется не только тропа."
+            ]
+          ],
+          "next": "zs2_3_2"
+        },
+        "zs2_3_2": {
+          "place": "Вода, которая возвращается",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Тогда время тоже может быть ненадёжным."
+            ]
+          ],
+          "next": "zs2_3_3"
+        },
+        "zs2_3_b0": {
+          "place": "Вода, которая возвращается · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Тот же интервал. Это закономерность."
+            ]
+          ],
+          "next": "s3"
+        },
+        "zs2_3_b1": {
+          "place": "Вода, которая возвращается · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "На поверхности возникает круг из девяти волн."
+            ]
+          ],
+          "next": "s3"
+        },
+        "zs2_3_b2": {
+          "place": "Вода, которая возвращается · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Не рискуем. У нас есть подтверждение."
+            ]
+          ],
+          "next": "s3"
+        },
+        "zs2_3_3": {
+          "place": "Вода, которая возвращается",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить повторение вторым листом",
+              "to": "zs2_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Задать вопрос воде",
+              "to": "zs2_3_b1",
+              "effects": {
+                "Связь с лесом": 2
+              },
+              "note": "Связь с лесом +2"
+            },
+            {
+              "text": "Увести всех от берега",
+              "to": "zs2_3_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs3_0_0": {
+          "place": "Кухня лесничего",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Запасов почти нет. Зато стены защищают от ветра."
+            ]
+          ],
+          "next": "zs3_0_1"
+        },
+        "zs3_0_1": {
+          "place": "Кухня лесничего",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Кто-то накрыл стол на восемь человек."
+            ]
+          ],
+          "next": "zs3_0_2"
+        },
+        "zs3_0_2": {
+          "place": "Кухня лесничего",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Максим",
+              "И ни одной чистой кружки. Вот настоящий ужас."
+            ]
+          ],
+          "next": "zs3_0_3"
+        },
+        "zs3_0_b0": {
+          "place": "Кухня лесничего · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Я проверю воду, а вы разложите сухие вещи."
+            ]
+          ],
+          "next": "zs3_1_0"
+        },
+        "zs3_0_b1": {
+          "place": "Кухня лесничего · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Алина",
+              "У каждой кружки выцарапана буква."
+            ]
+          ],
+          "next": "zs3_1_0"
+        },
+        "zs3_0_b2": {
+          "place": "Кухня лесничего · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Давай договоримся, что завтрак будет в нормальном месте."
+            ]
+          ],
+          "next": "zs3_1_0"
+        },
+        "zs3_0_3": {
+          "place": "Кухня лесничего",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Организовать общий отдых",
+              "to": "zs3_0_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Осмотреть расстановку предметов",
+              "to": "zs3_0_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Поддержать её настроение",
+              "to": "zs3_0_b2",
+              "effects": {
+                "Соня": 1
+              },
+              "note": "Соня +1"
+            }
+          ]
+        },
+        "zs3_1_0": {
+          "place": "Плед у окна",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Я привыкла помогать другим, но самой просить трудно."
+            ]
+          ],
+          "next": "zs3_1_1"
+        },
+        "zs3_1_1": {
+          "place": "Плед у окна",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Здесь никто не обязан быть непробиваемым."
+            ]
+          ],
+          "next": "zs3_1_2"
+        },
+        "zs3_1_2": {
+          "place": "Плед у окна",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Лера оставляет рядом свободное место."
+            ]
+          ],
+          "next": "zs3_1_3"
+        },
+        "zs3_1_b0": {
+          "place": "Плед у окна · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Да, просто посиди со мной. Это уже помогает."
+            ]
+          ],
+          "next": "zs3_2_0"
+        },
+        "zs3_1_b1": {
+          "place": "Плед у окна · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Иногда мне тоже нужно услышать, что я справляюсь."
+            ]
+          ],
+          "next": "zs3_2_0"
+        },
+        "zs3_1_b2": {
+          "place": "Плед у окна · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Каждый получает сухой плед, и разговор становится спокойнее."
+            ]
+          ],
+          "next": "zs3_2_0"
+        },
+        "zs3_1_3": {
+          "place": "Плед у окна",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Спросить, хочет ли она компании",
+              "to": "zs3_1_b0",
+              "effects": {
+                "Лера": 2
+              },
+              "note": "Лера +2"
+            },
+            {
+              "text": "Поблагодарить Киру за поддержку",
+              "to": "zs3_1_b1",
+              "effects": {
+                "Кира": 1
+              },
+              "note": "Кира +1"
+            },
+            {
+              "text": "Раздать тёплые вещи всем",
+              "to": "zs3_1_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs3_2_0": {
+          "place": "Спор о съёмке",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Я не хочу, чтобы чей-то страх оказался в ролике без разрешения."
+            ]
+          ],
+          "next": "zs3_2_1"
+        },
+        "zs3_2_1": {
+          "place": "Спор о съёмке",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Согласен. Снимать тайком не будем."
+            ]
+          ],
+          "next": "zs3_2_2"
+        },
+        "zs3_2_2": {
+          "place": "Спор о съёмке",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Соня",
+              "А вот мои удачные шутки можете оставить."
+            ]
+          ],
+          "next": "zs3_2_3"
+        },
+        "zs3_2_b0": {
+          "place": "Спор о съёмке · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Каждый сможет попросить удалить свой кадр."
+            ]
+          ],
+          "next": "zs3_3_0"
+        },
+        "zs3_2_b1": {
+          "place": "Спор о съёмке · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Так сохраним доказательства и чужую приватность."
+            ]
+          ],
+          "next": "zs3_3_0"
+        },
+        "zs3_2_b2": {
+          "place": "Спор о съёмке · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Сделаем историю о дружбе, если выйдем."
+            ]
+          ],
+          "next": "zs3_3_0"
+        },
+        "zs3_2_3": {
+          "place": "Спор о съёмке",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Согласовать правила записи",
+              "to": "zs3_2_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Отделить записи аномалий от лиц",
+              "to": "zs3_2_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Обсудить будущий монтаж",
+              "to": "zs3_2_b2",
+              "effects": {
+                "Соня": 1
+              },
+              "note": "Соня +1"
+            }
+          ]
+        },
+        "zs3_3_0": {
+          "place": "Свет фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Смешно, что я больше боюсь тишины, чем монстра."
+            ]
+          ],
+          "next": "zs3_3_1"
+        },
+        "zs3_3_1": {
+          "place": "Свет фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Иногда тишина просто даёт время услышать себя."
+            ]
+          ],
+          "next": "zs3_3_2"
+        },
+        "zs3_3_2": {
+          "place": "Свет фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Фонарь освещает круг друзей, за окном темно."
+            ]
+          ],
+          "next": "zs3_3_3"
+        },
+        "zs3_3_b0": {
+          "place": "Свет фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Спасибо, теперь тишина не кажется такой тяжёлой."
+            ]
+          ],
+          "next": "s4"
+        },
+        "zs3_3_b1": {
+          "place": "Свет фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Я не стану делать из них легенду. Это между нами."
+            ]
+          ],
+          "next": "s4"
+        },
+        "zs3_3_b2": {
+          "place": "Свет фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Все отдыхают, не требуя друг от друга разговоров."
+            ]
+          ],
+          "next": "s4"
+        },
+        "zs3_3_3": {
+          "place": "Свет фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Поговорить с Соней о её страхе",
+              "to": "zs3_3_b0",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Поделиться своими сомнениями с Никой",
+              "to": "zs3_3_b1",
+              "effects": {
+                "Ника": 2
+              },
+              "note": "Ника +2"
+            },
+            {
+              "text": "Предложить тихую минуту",
+              "to": "zs3_3_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs4_0_0": {
+          "place": "Обрывок газеты",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Здесь заметка об исчезновении туристов. Дата совпадает с дневником."
+            ]
+          ],
+          "next": "zs4_0_1"
+        },
+        "zs4_0_1": {
+          "place": "Обрывок газеты",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Имена частично замазаны."
+            ]
+          ],
+          "next": "zs4_0_2"
+        },
+        "zs4_0_2": {
+          "place": "Обрывок газеты",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "На обороте есть список поисковых групп."
+            ]
+          ],
+          "next": "zs4_0_3"
+        },
+        "zs4_0_b0": {
+          "place": "Обрывок газеты · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Пропавших восемь, а поисковиков девять."
+            ]
+          ],
+          "next": "zs4_1_0"
+        },
+        "zs4_0_b1": {
+          "place": "Обрывок газеты · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Он был одним из поисковиков, а не пропавшим."
+            ]
+          ],
+          "next": "zs4_1_0"
+        },
+        "zs4_0_b2": {
+          "place": "Обрывок газеты · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Теперь у нас одна общая версия, а не восемь разных."
+            ]
+          ],
+          "next": "zs4_1_0"
+        },
+        "zs4_0_3": {
+          "place": "Обрывок газеты",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сопоставить списки",
+              "to": "zs4_0_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Попросить объяснить связь с дедом",
+              "to": "zs4_0_b1",
+              "effects": {
+                "Илья": 2
+              },
+              "note": "Илья +2"
+            },
+            {
+              "text": "Передать находку всем",
+              "to": "zs4_0_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs4_1_0": {
+          "place": "Портрет на стене",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Лицо лесничего на фотографии стёрлось."
+            ]
+          ],
+          "next": "zs4_1_1"
+        },
+        "zs4_1_1": {
+          "place": "Портрет на стене",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Лера",
+              "А имя на обороте осталось."
+            ]
+          ],
+          "next": "zs4_1_2"
+        },
+        "zs4_1_2": {
+          "place": "Портрет на стене",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Матвей. Значит, это не просто безымянная легенда."
+            ]
+          ],
+          "next": "zs4_1_3"
+        },
+        "zs4_1_b0": {
+          "place": "Портрет на стене · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Имя хранителя может понадобиться в конце."
+            ]
+          ],
+          "next": "zs4_2_0"
+        },
+        "zs4_1_b1": {
+          "place": "Портрет на стене · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Свет в комнате на секунду становится теплее."
+            ]
+          ],
+          "next": "zs4_2_0"
+        },
+        "zs4_1_b2": {
+          "place": "Портрет на стене · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Не будем превращать чужую память в сувенир."
+            ]
+          ],
+          "next": "zs4_2_0"
+        },
+        "zs4_1_3": {
+          "place": "Портрет на стене",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Записать имя и дату",
+              "to": "zs4_1_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Произнести имя вслух",
+              "to": "zs4_1_b1",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            },
+            {
+              "text": "Убрать фотографию без повреждений",
+              "to": "zs4_1_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs4_2_0": {
+          "place": "Восемь конвертов",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Каждый конверт подписан именем, а внутри пусто."
+            ]
+          ],
+          "next": "zs4_2_1"
+        },
+        "zs4_2_1": {
+          "place": "Восемь конвертов",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Возможно, письма вынули, чтобы никто не узнал правду."
+            ]
+          ],
+          "next": "zs4_2_2"
+        },
+        "zs4_2_2": {
+          "place": "Восемь конвертов",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Или их содержимое хранится в самом лесу."
+            ]
+          ],
+          "next": "zs4_2_3"
+        },
+        "zs4_2_b0": {
+          "place": "Восемь конвертов · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Он совпадает с порядком фамилий из дневника."
+            ]
+          ],
+          "next": "zs4_3_0"
+        },
+        "zs4_2_b1": {
+          "place": "Восемь конвертов · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Если мы правы, письма можно вернуть не силой, а словами."
+            ]
+          ],
+          "next": "zs4_3_0"
+        },
+        "zs4_2_b2": {
+          "place": "Восемь конвертов · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Сначала сделаем копии, потом продолжим."
+            ]
+          ],
+          "next": "zs4_3_0"
+        },
+        "zs4_2_3": {
+          "place": "Восемь конвертов",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить порядок конвертов",
+              "to": "zs4_2_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Обсудить версию о памяти",
+              "to": "zs4_2_b1",
+              "effects": {
+                "Ника": 1
+              },
+              "note": "Ника +1"
+            },
+            {
+              "text": "Оставить всё на месте",
+              "to": "zs4_2_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs4_3_0": {
+          "place": "Вид на вышку",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Даня",
+              "С крыши сторожки видна вышка, но она ближе, чем была."
+            ]
+          ],
+          "next": "zs4_3_1"
+        },
+        "zs4_3_1": {
+          "place": "Вид на вышку",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Лес меняет расстояния."
+            ]
+          ],
+          "next": "zs4_3_2"
+        },
+        "zs4_3_2": {
+          "place": "Вид на вышку",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Значит, надо доверять не расстоянию, а последовательности ориентиров."
+            ]
+          ],
+          "next": "zs4_3_3"
+        },
+        "zs4_3_b0": {
+          "place": "Вид на вышку · последствие",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Сторожка, ручей, часовня. Это рабочая схема."
+            ]
+          ],
+          "next": "xs4_0"
+        },
+        "zs4_3_b1": {
+          "place": "Вид на вышку · последствие",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Спасибо. Тогда держимся ниже, не лезем на вышку."
+            ]
+          ],
+          "next": "xs4_0"
+        },
+        "zs4_3_b2": {
+          "place": "Вид на вышку · последствие",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Каждый запоминает три ориентира."
+            ]
+          ],
+          "next": "xs4_0"
+        },
+        "zs4_3_3": {
+          "place": "Вид на вышку",
+          "image": "https://appassets.androidplatform.net/forest/17.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Нанести ориентиры по порядку",
+              "to": "zs4_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Согласиться с её оценкой риска",
+              "to": "zs4_3_b1",
+              "effects": {
+                "Кира": 1
+              },
+              "note": "Кира +1"
+            },
+            {
+              "text": "Показать схему остальным",
+              "to": "zs4_3_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs5_0_0": {
+          "place": "У крутого берега",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Доска на мосту гнилая."
+            ]
+          ],
+          "next": "zs5_0_1"
+        },
+        "zs5_0_1": {
+          "place": "У крутого берега",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Обход займёт время, зато мы не будем рисковать."
+            ]
+          ],
+          "next": "zs5_0_2"
+        },
+        "zs5_0_2": {
+          "place": "У крутого берега",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Есть камни ниже по течению."
+            ]
+          ],
+          "next": "zs5_0_3"
+        },
+        "zs5_0_b0": {
+          "place": "У крутого берега · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Идём вместе, не спешим."
+            ]
+          ],
+          "next": "zs5_1_0"
+        },
+        "zs5_0_b1": {
+          "place": "У крутого берега · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Вот три устойчивых. Покажем путь остальным."
+            ]
+          ],
+          "next": "zs5_1_0"
+        },
+        "zs5_0_b2": {
+          "place": "У крутого берега · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Алина",
+              "На карте теперь есть предупреждение."
+            ]
+          ],
+          "next": "zs5_1_0"
+        },
+        "zs5_0_3": {
+          "place": "У крутого берега",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Выбрать обход",
+              "to": "zs5_0_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Проверить камни с Даней",
+              "to": "zs5_0_b1",
+              "effects": {
+                "Даня": 2
+              },
+              "note": "Даня +2"
+            },
+            {
+              "text": "Отметить опасный мост",
+              "to": "zs5_0_b2",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            }
+          ]
+        },
+        "zs5_1_0": {
+          "place": "Разговор у воды",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Я не думала, что Максим умеет молчать дольше минуты."
+            ]
+          ],
+          "next": "zs5_1_1"
+        },
+        "zs5_1_1": {
+          "place": "Разговор у воды",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Это редкая платная функция. Сегодня бесплатно."
+            ]
+          ],
+          "next": "zs5_1_2"
+        },
+        "zs5_1_2": {
+          "place": "Разговор у воды",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Даже Даня смеётся."
+            ]
+          ],
+          "next": "zs5_1_3"
+        },
+        "zs5_1_b0": {
+          "place": "Разговор у воды · последствие",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Если выберемся, пойдём гулять без камеры?"
+            ]
+          ],
+          "next": "zs5_2_0"
+        },
+        "zs5_1_b1": {
+          "place": "Разговор у воды · последствие",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Хорошо, когда мы снова обычные люди, а не участники страшилки."
+            ]
+          ],
+          "next": "zs5_2_0"
+        },
+        "zs5_1_b2": {
+          "place": "Разговор у воды · последствие",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Шум ручья постепенно успокаивает."
+            ]
+          ],
+          "next": "zs5_2_0"
+        },
+        "zs5_1_3": {
+          "place": "Разговор у воды",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Остаться рядом с Соней",
+              "to": "zs5_1_b0",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Поддержать общий разговор",
+              "to": "zs5_1_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Послушать воду",
+              "to": "zs5_1_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs5_2_0": {
+          "place": "Вещи на другом берегу",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Чей-то рюкзак. Он лежит так, будто его оставили вчера."
+            ]
+          ],
+          "next": "zs5_2_1"
+        },
+        "zs5_2_1": {
+          "place": "Вещи на другом берегу",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Илья",
+              "На нашивке фамилия из списка пропавших."
+            ]
+          ],
+          "next": "zs5_2_2"
+        },
+        "zs5_2_2": {
+          "place": "Вещи на другом берегу",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Не будем открывать личные письма без необходимости."
+            ]
+          ],
+          "next": "zs5_2_3"
+        },
+        "zs5_2_b0": {
+          "place": "Вещи на другом берегу · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Это доказательство, что пропавшие проходили здесь."
+            ]
+          ],
+          "next": "zs5_3_0"
+        },
+        "zs5_2_b1": {
+          "place": "Вещи на другом берегу · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Берег пуст. Мы никого не бросаем."
+            ]
+          ],
+          "next": "zs5_3_0"
+        },
+        "zs5_2_b2": {
+          "place": "Вещи на другом берегу · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "На миг рюкзак становится новым, затем снова ветхим."
+            ]
+          ],
+          "next": "zs5_3_0"
+        },
+        "zs5_2_3": {
+          "place": "Вещи на другом берегу",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Записать фамилию и место",
+              "to": "zs5_2_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Убедиться, что поблизости нет людей",
+              "to": "zs5_2_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Назвать фамилию владельца",
+              "to": "zs5_2_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs5_3_0": {
+          "place": "Метки на верёвке",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Если верёвку не отпускать, мы не потеряем направление."
+            ]
+          ],
+          "next": "zs5_3_1"
+        },
+        "zs5_3_1": {
+          "place": "Метки на верёвке",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Ника",
+              "А если лес покажет ложный конец?"
+            ]
+          ],
+          "next": "zs5_3_2"
+        },
+        "zs5_3_2": {
+          "place": "Метки на верёвке",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Тогда будем сверять голоса условным словом."
+            ]
+          ],
+          "next": "zs5_3_3"
+        },
+        "zs5_3_b0": {
+          "place": "Метки на верёвке · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Кира",
+              "«Шоколад». Никто не забудет."
+            ]
+          ],
+          "next": "s6"
+        },
+        "zs5_3_b1": {
+          "place": "Метки на верёвке · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Теперь каждый знает своё место."
+            ]
+          ],
+          "next": "s6"
+        },
+        "zs5_3_b2": {
+          "place": "Метки на верёвке · последствие",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Верёвка натягивается, когда кто-то произносит ложное имя."
+            ]
+          ],
+          "next": "s6"
+        },
+        "zs5_3_3": {
+          "place": "Метки на верёвке",
+          "image": "https://appassets.androidplatform.net/forest/22.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Согласовать условное слово",
+              "to": "zs5_3_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Помочь распределить верёвку",
+              "to": "zs5_3_b1",
+              "effects": {
+                "Даня": 1
+              },
+              "note": "Даня +1"
+            },
+            {
+              "text": "Записать, как меняется натяжение",
+              "to": "zs5_3_b2",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            }
+          ]
+        },
+        "zs6_0_0": {
+          "place": "Танец у фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Я придумала способ согреться. Танцуем, пока никто не видит."
+            ]
+          ],
+          "next": "zs6_0_1"
+        },
+        "zs6_0_1": {
+          "place": "Танец у фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Все видят, Соня."
+            ]
+          ],
+          "next": "zs6_0_2"
+        },
+        "zs6_0_2": {
+          "place": "Танец у фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Тогда тем более. Кто со мной?"
+            ]
+          ],
+          "next": "zs6_0_3"
+        },
+        "zs6_0_b0": {
+          "place": "Танец у фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "С удовольствием. Только не наступай мне на ноги."
+            ]
+          ],
+          "next": "zs6_1_0"
+        },
+        "zs6_0_b1": {
+          "place": "Танец у фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Самая странная дискотека в моей жизни."
+            ]
+          ],
+          "next": "zs6_1_0"
+        },
+        "zs6_0_b2": {
+          "place": "Танец у фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья двигаются в круге света, и страх отступает."
+            ]
+          ],
+          "next": "zs6_1_0"
+        },
+        "zs6_0_3": {
+          "place": "Танец у фонаря",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Пригласить Соню на танец",
+              "to": "zs6_0_b0",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Позвать всю компанию",
+              "to": "zs6_0_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Посидеть рядом и улыбнуться",
+              "to": "zs6_0_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs6_1_0": {
+          "place": "Чужие ожидания",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Люди иногда считают, что забота означает согласие на всё."
+            ]
+          ],
+          "next": "zs6_1_1"
+        },
+        "zs6_1_1": {
+          "place": "Чужие ожидания",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Не означает. Можно сказать «нет» кому угодно."
+            ]
+          ],
+          "next": "zs6_1_2"
+        },
+        "zs6_1_2": {
+          "place": "Чужие ожидания",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Этот разговор меняет тон вечера."
+            ]
+          ],
+          "next": "zs6_1_3"
+        },
+        "zs6_1_b0": {
+          "place": "Чужие ожидания · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Спасибо. Тогда мне проще говорить о своих чувствах."
+            ]
+          ],
+          "next": "zs6_2_0"
+        },
+        "zs6_1_b1": {
+          "place": "Чужие ожидания · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Я учусь не отвечать за всех. Не всегда получается."
+            ]
+          ],
+          "next": "zs6_2_0"
+        },
+        "zs6_1_b2": {
+          "place": "Чужие ожидания · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Договорились. Никаких обязательных признаний."
+            ]
+          ],
+          "next": "zs6_2_0"
+        },
+        "zs6_1_3": {
+          "place": "Чужие ожидания",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Поддержать её право на границы",
+              "to": "zs6_1_b0",
+              "effects": {
+                "Лера": 2
+              },
+              "note": "Лера +2"
+            },
+            {
+              "text": "Спросить, как она сама справляется",
+              "to": "zs6_1_b1",
+              "effects": {
+                "Кира": 2
+              },
+              "note": "Кира +2"
+            },
+            {
+              "text": "Предложить уважать личные решения",
+              "to": "zs6_1_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs6_2_0": {
+          "place": "Огонь и разговор о любви",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Не люблю, когда кто-то пытается определить за меня, кого я должен любить."
+            ]
+          ],
+          "next": "zs6_2_1"
+        },
+        "zs6_2_1": {
+          "place": "Огонь и разговор о любви",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Я тоже. Человек — не задача с единственным ответом."
+            ]
+          ],
+          "next": "zs6_2_2"
+        },
+        "zs6_2_2": {
+          "place": "Огонь и разговор о любви",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "У костра становится тише."
+            ]
+          ],
+          "next": "zs6_2_3"
+        },
+        "zs6_2_b0": {
+          "place": "Огонь и разговор о любви · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Спасибо за доверие. Я не стану рассказывать это другим."
+            ]
+          ],
+          "next": "zs6_3_0"
+        },
+        "zs6_2_b1": {
+          "place": "Огонь и разговор о любви · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Честность и возможность быть собой, даже когда неудобно."
+            ]
+          ],
+          "next": "zs6_3_0"
+        },
+        "zs6_2_b2": {
+          "place": "Огонь и разговор о любви · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Каждый решит сам, чем хочет поделиться."
+            ]
+          ],
+          "next": "zs6_3_0"
+        },
+        "zs6_2_3": {
+          "place": "Огонь и разговор о любви",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Поделиться похожим опытом",
+              "to": "zs6_2_b0",
+              "effects": {
+                "Илья": 2
+              },
+              "note": "Илья +2"
+            },
+            {
+              "text": "Спросить, что ему важно в отношениях",
+              "to": "zs6_2_b1",
+              "effects": {
+                "Даня": 2
+              },
+              "note": "Даня +2"
+            },
+            {
+              "text": "Оставить разговор открытым для всех",
+              "to": "zs6_2_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs6_3_0": {
+          "place": "Последняя конфета",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Максим",
+              "У нас одна конфета на восемь человек."
+            ]
+          ],
+          "next": "zs6_3_1"
+        },
+        "zs6_3_1": {
+          "place": "Последняя конфета",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Это моральная дилемма, достойная легенды."
+            ]
+          ],
+          "next": "zs6_3_2"
+        },
+        "zs6_3_2": {
+          "place": "Последняя конфета",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Разделить её на восемь частей, конечно."
+            ]
+          ],
+          "next": "zs6_3_3"
+        },
+        "zs6_3_b0": {
+          "place": "Последняя конфета · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Вот это настоящий командный дух."
+            ]
+          ],
+          "next": "s7"
+        },
+        "zs6_3_b1": {
+          "place": "Последняя конфета · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Я поделюсь. Иначе это будет слишком драматично."
+            ]
+          ],
+          "next": "s7"
+        },
+        "zs6_3_b2": {
+          "place": "Последняя конфета · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Договорились. Награда за выход."
+            ]
+          ],
+          "next": "s7"
+        },
+        "zs6_3_3": {
+          "place": "Последняя конфета",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Разделить сладость между всеми",
+              "to": "zs6_3_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Отдать конфету Соне",
+              "to": "zs6_3_b1",
+              "effects": {
+                "Соня": 1
+              },
+              "note": "Соня +1"
+            },
+            {
+              "text": "Предложить оставить её на рассвет",
+              "to": "zs6_3_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs7_0_0": {
+          "place": "След исчезнувшего фонаря",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Фонарь Ники лежал здесь, но теперь след ведёт к воде."
+            ]
+          ],
+          "next": "zs7_0_1"
+        },
+        "zs7_0_1": {
+          "place": "След исчезнувшего фонаря",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Мы слышали голос справа. Это противоречие."
+            ]
+          ],
+          "next": "zs7_0_2"
+        },
+        "zs7_0_2": {
+          "place": "След исчезнувшего фонаря",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Сначала проверим реальные следы."
+            ]
+          ],
+          "next": "zs7_0_3"
+        },
+        "zs7_0_b0": {
+          "place": "След исчезнувшего фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Эти настоящие. Они ведут к группе кустов."
+            ]
+          ],
+          "next": "zs7_1_0"
+        },
+        "zs7_0_b1": {
+          "place": "След исчезнувшего фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Три свистка. Ждём ответа, не разбегаемся."
+            ]
+          ],
+          "next": "zs7_1_0"
+        },
+        "zs7_0_b2": {
+          "place": "След исчезнувшего фонаря · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "В тумане появляется путь, но вы проверяете его вместе."
+            ]
+          ],
+          "next": "zs7_1_0"
+        },
+        "zs7_0_3": {
+          "place": "След исчезнувшего фонаря",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сравнить отпечатки подошв",
+              "to": "zs7_0_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Искать по согласованному сигналу",
+              "to": "zs7_0_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Назвать Нику по имени",
+              "to": "zs7_0_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs7_1_0": {
+          "place": "После возвращения Ники",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Я не понимала, где нахожусь. Всё выглядело как мой дом."
+            ]
+          ],
+          "next": "zs7_1_1"
+        },
+        "zs7_1_1": {
+          "place": "После возвращения Ники",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Ты уже здесь. Не надо рассказывать, если не готова."
+            ]
+          ],
+          "next": "zs7_1_2"
+        },
+        "zs7_1_2": {
+          "place": "После возвращения Ники",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Мы можем просто посидеть рядом."
+            ]
+          ],
+          "next": "zs7_1_3"
+        },
+        "zs7_1_b0": {
+          "place": "После возвращения Ники · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Да. Спасибо, что спросил. Мне стало спокойнее."
+            ]
+          ],
+          "next": "zs7_2_0"
+        },
+        "zs7_1_b1": {
+          "place": "После возвращения Ники · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Согласна. Теперь проверяем друг друга чаще."
+            ]
+          ],
+          "next": "zs7_2_0"
+        },
+        "zs7_1_b2": {
+          "place": "После возвращения Ники · последствие",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Я расскажу позже. Сейчас мне нужно прийти в себя."
+            ]
+          ],
+          "next": "zs7_2_0"
+        },
+        "zs7_1_3": {
+          "place": "После возвращения Ники",
+          "image": "https://appassets.androidplatform.net/forest/23.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Спросить, хочет ли она объятий",
+              "to": "zs7_1_b0",
+              "effects": {
+                "Ника": 2
+              },
+              "note": "Ника +2"
+            },
+            {
+              "text": "Объяснить группе, что обвинения не помогут",
+              "to": "zs7_1_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Настаивать на немедленных объяснениях",
+              "to": "zs7_1_b2",
+              "effects": {
+                "Ника": -1
+              },
+              "note": "Ника -1"
+            }
+          ]
+        },
+        "zs7_2_0": {
+          "place": "Новый маршрут",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Если лес может показать дом, он умеет использовать память."
+            ]
+          ],
+          "next": "zs7_2_1"
+        },
+        "zs7_2_1": {
+          "place": "Новый маршрут",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Значит, нельзя проверять дорогу только по знакомым вещам."
+            ]
+          ],
+          "next": "zs7_2_2"
+        },
+        "zs7_2_2": {
+          "place": "Новый маршрут",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Нужны независимые ориентиры."
+            ]
+          ],
+          "next": "zs7_2_3"
+        },
+        "zs7_2_b0": {
+          "place": "Новый маршрут · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Хорошо. Новые факты лесу сложнее подделать."
+            ]
+          ],
+          "next": "zs7_3_0"
+        },
+        "zs7_2_b1": {
+          "place": "Новый маршрут · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Двое следят за тропой, двое за звуками."
+            ]
+          ],
+          "next": "zs7_3_0"
+        },
+        "zs7_2_b2": {
+          "place": "Новый маршрут · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Картинка менялась, когда я пыталась вспомнить своё имя."
+            ]
+          ],
+          "next": "zs7_3_0"
+        },
+        "zs7_2_3": {
+          "place": "Новый маршрут",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Выбрать признаки, которых никто не видел раньше",
+              "to": "zs7_2_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Распределить наблюдение",
+              "to": "zs7_2_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Спросить Нику о повторении",
+              "to": "zs7_2_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs7_3_0": {
+          "place": "Три голоса",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Три разных голоса зовут компанию, но ни один не отвечает на вопрос."
+            ]
+          ],
+          "next": "zs7_3_1"
+        },
+        "zs7_3_1": {
+          "place": "Три голоса",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Как будто кто-то включил старую запись."
+            ]
+          ],
+          "next": "zs7_3_2"
+        },
+        "zs7_3_2": {
+          "place": "Три голоса",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Значит, можно отличить настоящее от подделки."
+            ]
+          ],
+          "next": "zs7_3_3"
+        },
+        "zs7_3_b0": {
+          "place": "Три голоса · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Ни одного ответа. Они только повторяются."
+            ]
+          ],
+          "next": "s8"
+        },
+        "zs7_3_b1": {
+          "place": "Три голоса · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Запомнили. Проверяем голос, прежде чем идти на него."
+            ]
+          ],
+          "next": "s8"
+        },
+        "zs7_3_b2": {
+          "place": "Три голоса · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Верно. Не нужно слушать то, что нас пугает."
+            ]
+          ],
+          "next": "s8"
+        },
+        "zs7_3_3": {
+          "place": "Три голоса",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Задать голосам новый вопрос",
+              "to": "zs7_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Предупредить всех",
+              "to": "zs7_3_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Закрыть разговор и двигаться дальше",
+              "to": "zs7_3_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs8_0_0": {
+          "place": "Пруд без отражения",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Вы видите то, что принесли сюда сами."
+            ]
+          ],
+          "next": "zs8_0_1"
+        },
+        "zs8_0_1": {
+          "place": "Пруд без отражения",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Тогда почему на воде нет твоего лица?"
+            ]
+          ],
+          "next": "zs8_0_2"
+        },
+        "zs8_0_2": {
+          "place": "Пруд без отражения",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Потому что я забыл его раньше, чем забыл имя."
+            ]
+          ],
+          "next": "zs8_0_3"
+        },
+        "zs8_0_b0": {
+          "place": "Пруд без отражения · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Да. Но решать, помогать ли мне, будете вы."
+            ]
+          ],
+          "next": "zs8_1_0"
+        },
+        "zs8_0_b1": {
+          "place": "Пруд без отражения · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Одинаковая одежда. Это действительно бывший лесничий."
+            ]
+          ],
+          "next": "zs8_1_0"
+        },
+        "zs8_0_b2": {
+          "place": "Пруд без отражения · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Мы можем выслушать его, не отдавая ему свои решения."
+            ]
+          ],
+          "next": "zs8_1_0"
+        },
+        "zs8_0_3": {
+          "place": "Пруд без отражения",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Спросить, хочет ли он вернуть память",
+              "to": "zs8_0_b0",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Сравнить отражение со старой фотографией",
+              "to": "zs8_0_b1",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Держаться рядом с друзьями",
+              "to": "zs8_0_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs8_1_0": {
+          "place": "Кольцо на берегу",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Камни здесь стоят так же, как на рисунке."
+            ]
+          ],
+          "next": "zs8_1_1"
+        },
+        "zs8_1_1": {
+          "place": "Кольцо на берегу",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Но внутренний круг разрушен."
+            ]
+          ],
+          "next": "zs8_1_2"
+        },
+        "zs8_1_2": {
+          "place": "Кольцо на берегу",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Это не выход. Это память о первой попытке уйти."
+            ]
+          ],
+          "next": "zs8_1_3"
+        },
+        "zs8_1_b0": {
+          "place": "Кольцо на берегу · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Сравним с настоящим кольцом позже."
+            ]
+          ],
+          "next": "zs8_2_0"
+        },
+        "zs8_1_b1": {
+          "place": "Кольцо на берегу · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Обещание не было исполнено. Лес снова начинает ту ночь."
+            ]
+          ],
+          "next": "zs8_2_0"
+        },
+        "zs8_1_b2": {
+          "place": "Кольцо на берегу · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Верно. Пока не знаем правил, остаёмся снаружи."
+            ]
+          ],
+          "next": "zs8_2_0"
+        },
+        "zs8_1_3": {
+          "place": "Кольцо на берегу",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Зарисовать устройство круга",
+              "to": "zs8_1_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Спросить, почему память повторяется",
+              "to": "zs8_1_b1",
+              "effects": {
+                "Связь с лесом": 2
+              },
+              "note": "Связь с лесом +2"
+            },
+            {
+              "text": "Не входить в неизвестный круг",
+              "to": "zs8_1_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs8_2_0": {
+          "place": "Предложение хранителя",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Я могу показать вам короткую дорогу."
+            ]
+          ],
+          "next": "zs8_2_1"
+        },
+        "zs8_2_1": {
+          "place": "Предложение хранителя",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Только если мы сможем отказаться в любой момент."
+            ]
+          ],
+          "next": "zs8_2_2"
+        },
+        "zs8_2_2": {
+          "place": "Предложение хранителя",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Можете. Я не стану закрывать тропу."
+            ]
+          ],
+          "next": "zs8_2_3"
+        },
+        "zs8_2_b0": {
+          "place": "Предложение хранителя · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Дорога открыта. Вы сами решите, идти ли по ней."
+            ]
+          ],
+          "next": "zs8_3_0"
+        },
+        "zs8_2_b1": {
+          "place": "Предложение хранителя · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "К часовне, где лежат записи лесной службы."
+            ]
+          ],
+          "next": "zs8_3_0"
+        },
+        "zs8_2_b2": {
+          "place": "Предложение хранителя · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Тогда идём по карте, не будем зависеть от обещаний."
+            ]
+          ],
+          "next": "zs8_3_0"
+        },
+        "zs8_2_3": {
+          "place": "Предложение хранителя",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Принять помощь при ясных условиях",
+              "to": "zs8_2_b0",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Попросить объяснить, куда она ведёт",
+              "to": "zs8_2_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Выбрать обычную дорогу вместе",
+              "to": "zs8_2_b2",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            }
+          ]
+        },
+        "zs8_3_0": {
+          "place": "Разговор на расстоянии",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Я слышу ваши слова, даже если не понимаю чувства."
+            ]
+          ],
+          "next": "zs8_3_1"
+        },
+        "zs8_3_1": {
+          "place": "Разговор на расстоянии",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Чувства не всегда нужно объяснять. Важно уважать их."
+            ]
+          ],
+          "next": "zs8_3_2"
+        },
+        "zs8_3_2": {
+          "place": "Разговор на расстоянии",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Хранитель ждёт ответа, не приближаясь."
+            ]
+          ],
+          "next": "zs8_3_3"
+        },
+        "zs8_3_b0": {
+          "place": "Разговор на расстоянии · последствие",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Спасибо. Я постараюсь не путать внимание с обязанностью."
+            ]
+          ],
+          "next": "xs8_0"
+        },
+        "zs8_3_b1": {
+          "place": "Разговор на расстоянии · последствие",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Конечно. Друзья ждут тебя."
+            ]
+          ],
+          "next": "xs8_0"
+        },
+        "zs8_3_b2": {
+          "place": "Разговор на расстоянии · последствие",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Имена связывают память с человеком. Поэтому они так важны."
+            ]
+          ],
+          "next": "xs8_0"
+        },
+        "zs8_3_3": {
+          "place": "Разговор на расстоянии",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Предложить продолжить разговор",
+              "to": "zs8_3_b0",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Вернуться к остальным",
+              "to": "zs8_3_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Спросить о правилах леса",
+              "to": "zs8_3_b2",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            }
+          ]
+        },
+        "zs9_0_0": {
+          "place": "Вход в часовню",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Здесь искали пропавших. Сохранились следы поисковых групп."
+            ]
+          ],
+          "next": "zs9_0_1"
+        },
+        "zs9_0_1": {
+          "place": "Вход в часовню",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Алина",
+              "На стене дата той ночи."
+            ]
+          ],
+          "next": "zs9_0_2"
+        },
+        "zs9_0_2": {
+          "place": "Вход в часовню",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Время остановилось на 03:17."
+            ]
+          ],
+          "next": "zs9_0_3"
+        },
+        "zs9_0_b0": {
+          "place": "Вход в часовню · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Это конец первого цикла. Теперь можно сравнить часы."
+            ]
+          ],
+          "next": "zs9_1_0"
+        },
+        "zs9_0_b1": {
+          "place": "Вход в часовню · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Свод цел, но к стенам не прижимаемся."
+            ]
+          ],
+          "next": "zs9_1_0"
+        },
+        "zs9_0_b2": {
+          "place": "Вход в часовню · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Ника",
+              "В легенде рассвет всегда наступал после возвращения имён."
+            ]
+          ],
+          "next": "zs9_1_0"
+        },
+        "zs9_0_3": {
+          "place": "Вход в часовню",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Записать дату и время",
+              "to": "zs9_0_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Проверить, безопасен ли вход",
+              "to": "zs9_0_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Послушать рассказ Ники",
+              "to": "zs9_0_b2",
+              "effects": {
+                "Ника": 1
+              },
+              "note": "Ника +1"
+            }
+          ]
+        },
+        "zs9_1_0": {
+          "place": "Скамья в часовне",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Лера",
+              "В такой тишине неожиданно хочется рассказать правду."
+            ]
+          ],
+          "next": "zs9_1_1"
+        },
+        "zs9_1_1": {
+          "place": "Скамья в часовне",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Только свою. Чужие секреты не трогаем."
+            ]
+          ],
+          "next": "zs9_1_2"
+        },
+        "zs9_1_2": {
+          "place": "Скамья в часовне",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья рассаживаются на старых скамьях."
+            ]
+          ],
+          "next": "zs9_1_3"
+        },
+        "zs9_1_b0": {
+          "place": "Скамья в часовне · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Я сохраню это между нами. Ты можешь доверять мне."
+            ]
+          ],
+          "next": "zs9_2_0"
+        },
+        "zs9_1_b1": {
+          "place": "Скамья в часовне · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Подвести остальных. Но теперь я понимаю, что не обязана всё решать одна."
+            ]
+          ],
+          "next": "zs9_2_0"
+        },
+        "zs9_1_b2": {
+          "place": "Скамья в часовне · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Спасибо. Иногда это важнее слов."
+            ]
+          ],
+          "next": "zs9_2_0"
+        },
+        "zs9_1_3": {
+          "place": "Скамья в часовне",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Поделиться личным переживанием с Лерой",
+              "to": "zs9_1_b0",
+              "effects": {
+                "Лера": 2
+              },
+              "note": "Лера +2"
+            },
+            {
+              "text": "Спросить, чего боится Кира",
+              "to": "zs9_1_b1",
+              "effects": {
+                "Кира": 2
+              },
+              "note": "Кира +2"
+            },
+            {
+              "text": "Оставить каждому время на себя",
+              "to": "zs9_1_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs9_2_0": {
+          "place": "Список поисковиков",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Тут девять человек. Последний — Матвей."
+            ]
+          ],
+          "next": "zs9_2_1"
+        },
+        "zs9_2_1": {
+          "place": "Список поисковиков",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Значит, он был хранителем ещё до проклятия?"
+            ]
+          ],
+          "next": "zs9_2_2"
+        },
+        "zs9_2_2": {
+          "place": "Список поисковиков",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Или стал им после исчезновения восьмерых."
+            ]
+          ],
+          "next": "zs9_2_3"
+        },
+        "zs9_2_b0": {
+          "place": "Список поисковиков · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Матвей организовал поиски. Обещание было дано именно тогда."
+            ]
+          ],
+          "next": "zs9_3_0"
+        },
+        "zs9_2_b1": {
+          "place": "Список поисковиков · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "На стене проступает короткая фраза о возвращении."
+            ]
+          ],
+          "next": "zs9_3_0"
+        },
+        "zs9_2_b2": {
+          "place": "Список поисковиков · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Дед пытался остановить поиски до рассвета, но не успел."
+            ]
+          ],
+          "next": "zs9_3_0"
+        },
+        "zs9_2_3": {
+          "place": "Список поисковиков",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сопоставить список с газетой",
+              "to": "zs9_2_b0",
+              "effects": {
+                "Улики": 3
+              },
+              "note": "Улики +3"
+            },
+            {
+              "text": "Прочитать имя Матвея",
+              "to": "zs9_2_b1",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            },
+            {
+              "text": "Спросить о записи деда",
+              "to": "zs9_2_b2",
+              "effects": {
+                "Илья": 1
+              },
+              "note": "Илья +1"
+            }
+          ]
+        },
+        "zs9_3_0": {
+          "place": "Ключ от колокольни",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Ключ лежит на подоконнике. На нём цифра восемь."
+            ]
+          ],
+          "next": "zs9_3_1"
+        },
+        "zs9_3_1": {
+          "place": "Ключ от колокольни",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Восемь дверей, восемь имён. Всё повторяется."
+            ]
+          ],
+          "next": "zs9_3_2"
+        },
+        "zs9_3_2": {
+          "place": "Ключ от колокольни",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Колокольня может быть последним ориентиром."
+            ]
+          ],
+          "next": "zs9_3_3"
+        },
+        "zs9_3_b0": {
+          "place": "Ключ от колокольни · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Он открывает архивную нишу, не саму башню."
+            ]
+          ],
+          "next": "s10"
+        },
+        "zs9_3_b1": {
+          "place": "Ключ от колокольни · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Отметим место, но пока не рискуем."
+            ]
+          ],
+          "next": "s10"
+        },
+        "zs9_3_b2": {
+          "place": "Ключ от колокольни · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Возможно, каждая дверь связана с одним пропавшим."
+            ]
+          ],
+          "next": "s10"
+        },
+        "zs9_3_3": {
+          "place": "Ключ от колокольни",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить ключ по рисунку",
+              "to": "zs9_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Не брать ключ без нужды",
+              "to": "zs9_3_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Обсудить значение восьмёрки",
+              "to": "zs9_3_b2",
+              "effects": {
+                "Ника": 1
+              },
+              "note": "Ника +1"
+            }
+          ]
+        },
+        "zs10_0_0": {
+          "place": "Ночь без шуток",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Обычно я объясняю всё формулами. Сейчас не получается."
+            ]
+          ],
+          "next": "zs10_0_1"
+        },
+        "zs10_0_1": {
+          "place": "Ночь без шуток",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Не обязательно иметь ответ, чтобы быть полезным."
+            ]
+          ],
+          "next": "zs10_0_2"
+        },
+        "zs10_0_2": {
+          "place": "Ночь без шуток",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Они обмениваются улыбками."
+            ]
+          ],
+          "next": "zs10_0_3"
+        },
+        "zs10_0_b0": {
+          "place": "Ночь без шуток · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Спасибо. Мне важно, что ты не воспринимаешь сомнение как слабость."
+            ]
+          ],
+          "next": "zs10_1_0"
+        },
+        "zs10_0_b1": {
+          "place": "Ночь без шуток · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Я тоже боюсь. Но с вами легче не скрывать это."
+            ]
+          ],
+          "next": "zs10_1_0"
+        },
+        "zs10_0_b2": {
+          "place": "Ночь без шуток · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Согласна. Будем опираться на то, что знаем."
+            ]
+          ],
+          "next": "zs10_1_0"
+        },
+        "zs10_0_3": {
+          "place": "Ночь без шуток",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Поддержать Даню",
+              "to": "zs10_0_b0",
+              "effects": {
+                "Даня": 2
+              },
+              "note": "Даня +2"
+            },
+            {
+              "text": "Поддержать Илью",
+              "to": "zs10_0_b1",
+              "effects": {
+                "Илья": 2
+              },
+              "note": "Илья +2"
+            },
+            {
+              "text": "Предложить обсудить план вместе",
+              "to": "zs10_0_b2",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            }
+          ]
+        },
+        "zs10_1_0": {
+          "place": "Разговор о свидании",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Соня",
+              "После всего этого обычное кафе будет казаться приключением."
+            ]
+          ],
+          "next": "zs10_1_1"
+        },
+        "zs10_1_1": {
+          "place": "Разговор о свидании",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Особенно если там не будет заколдованных круассанов."
+            ]
+          ],
+          "next": "zs10_1_2"
+        },
+        "zs10_1_2": {
+          "place": "Разговор о свидании",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "В её голосе снова появляется привычная лёгкость."
+            ]
+          ],
+          "next": "zs10_1_3"
+        },
+        "zs10_1_b0": {
+          "place": "Разговор о свидании · последствие",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Давай. И без страшилок, пожалуйста."
+            ]
+          ],
+          "next": "zs10_2_0"
+        },
+        "zs10_1_b1": {
+          "place": "Разговор о свидании · последствие",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Было бы здорово увидеться в нормальной обстановке."
+            ]
+          ],
+          "next": "zs10_2_0"
+        },
+        "zs10_1_b2": {
+          "place": "Разговор о свидании · последствие",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Ты оставляешь будущие планы на потом."
+            ]
+          ],
+          "next": "zs10_2_0"
+        },
+        "zs10_1_3": {
+          "place": "Разговор о свидании",
+          "image": "https://appassets.androidplatform.net/forest/25.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Предложить встречу после возвращения",
+              "to": "zs10_1_b0",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Пригласить всех вместе",
+              "to": "zs10_1_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Не спешить с обещаниями",
+              "to": "zs10_1_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs10_2_0": {
+          "place": "У костра с Лерой",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Мне нравится, что можно говорить без необходимости казаться сильной."
+            ]
+          ],
+          "next": "zs10_2_1"
+        },
+        "zs10_2_1": {
+          "place": "У костра с Лерой",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Она смотрит на тебя и ждёт, не торопя ответа."
+            ]
+          ],
+          "next": "zs10_2_2"
+        },
+        "zs10_2_2": {
+          "place": "У костра с Лерой",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Мы рядом, если понадобится помощь."
+            ]
+          ],
+          "next": "zs10_2_3"
+        },
+        "zs10_2_b0": {
+          "place": "У костра с Лерой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Мне приятно это слышать. Давай узнаем друг друга ближе после похода."
+            ]
+          ],
+          "next": "zs10_3_0"
+        },
+        "zs10_2_b1": {
+          "place": "У костра с Лерой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Да, спасибо. Дружба тоже очень много значит."
+            ]
+          ],
+          "next": "zs10_3_0"
+        },
+        "zs10_2_b2": {
+          "place": "У костра с Лерой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Хорошо. Сейчас важнее не потерять дорогу."
+            ]
+          ],
+          "next": "zs10_3_0"
+        },
+        "zs10_2_3": {
+          "place": "У костра с Лерой",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Признаться в симпатии",
+              "to": "zs10_2_b0",
+              "effects": {
+                "Лера": 3
+              },
+              "note": "Лера +3"
+            },
+            {
+              "text": "Предложить дружеское объятие",
+              "to": "zs10_2_b1",
+              "effects": {
+                "Лера": 1
+              },
+              "note": "Лера +1"
+            },
+            {
+              "text": "Вернуться к общему обсуждению",
+              "to": "zs10_2_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs10_3_0": {
+          "place": "Огонёк над травой",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Видите светлячка? Он кружит точно над отметкой."
+            ]
+          ],
+          "next": "zs10_3_1"
+        },
+        "zs10_3_1": {
+          "place": "Огонёк над травой",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Может, это ещё один указатель."
+            ]
+          ],
+          "next": "zs10_3_2"
+        },
+        "zs10_3_2": {
+          "place": "Огонёк над травой",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Или просто светлячок, который устал от нас."
+            ]
+          ],
+          "next": "zs10_3_3"
+        },
+        "zs10_3_b0": {
+          "place": "Огонёк над травой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Совпало. Но всё равно проверим путь."
+            ]
+          ],
+          "next": "s11"
+        },
+        "zs10_3_b1": {
+          "place": "Огонёк над травой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Светлячок уходит к часовне и возвращается."
+            ]
+          ],
+          "next": "s11"
+        },
+        "zs10_3_b2": {
+          "place": "Огонёк над травой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Правильно. У нас уже достаточно данных."
+            ]
+          ],
+          "next": "s11"
+        },
+        "zs10_3_3": {
+          "place": "Огонёк над травой",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сравнить направление с картой",
+              "to": "zs10_3_b0",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Понаблюдать за светом",
+              "to": "zs10_3_b1",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            },
+            {
+              "text": "Не отходить от компании",
+              "to": "zs10_3_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs11_0_0": {
+          "place": "Гроза над тропой",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Ветер гнёт ветви, а вспышки освещают старую дорогу."
+            ]
+          ],
+          "next": "zs11_0_1"
+        },
+        "zs11_0_1": {
+          "place": "Гроза над тропой",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Главное — не стоять под одинокими деревьями."
+            ]
+          ],
+          "next": "zs11_0_2"
+        },
+        "zs11_0_2": {
+          "place": "Гроза над тропой",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Уходим к низкому каменному укрытию."
+            ]
+          ],
+          "next": "zs11_0_3"
+        },
+        "zs11_0_b0": {
+          "place": "Гроза над тропой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Восемь на месте. Проверяем самочувствие."
+            ]
+          ],
+          "next": "zs11_1_0"
+        },
+        "zs11_0_b1": {
+          "place": "Гроза над тропой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Вдали виден каменный круг. Это полезно."
+            ]
+          ],
+          "next": "zs11_1_0"
+        },
+        "zs11_0_b2": {
+          "place": "Гроза над тропой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Спасибо, что сказал. Мы подождём, пока ты соберёшься."
+            ]
+          ],
+          "next": "zs11_1_0"
+        },
+        "zs11_0_3": {
+          "place": "Гроза над тропой",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Помочь всем укрыться",
+              "to": "zs11_0_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Запомнить открывшийся ориентир",
+              "to": "zs11_0_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Испугаться и признаться друзьям",
+              "to": "zs11_0_b2",
+              "effects": {
+                "Страх": 1
+              },
+              "note": "Страх +1"
+            }
+          ]
+        },
+        "zs11_1_0": {
+          "place": "Промокшие вещи",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Мой рюкзак весит теперь как взрослый кабан."
+            ]
+          ],
+          "next": "zs11_1_1"
+        },
+        "zs11_1_1": {
+          "place": "Промокшие вещи",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Не оскорбляй кабанов."
+            ]
+          ],
+          "next": "zs11_1_2"
+        },
+        "zs11_1_2": {
+          "place": "Промокшие вещи",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Шутки потом, сначала сухие вещи."
+            ]
+          ],
+          "next": "zs11_1_3"
+        },
+        "zs11_1_b0": {
+          "place": "Промокшие вещи · последствие",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Теперь никто не остаётся без тёплой одежды."
+            ]
+          ],
+          "next": "zs11_2_0"
+        },
+        "zs11_1_b1": {
+          "place": "Промокшие вещи · последствие",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Спасибо. Я уже думала, что придётся носить этот рюкзак до пенсии."
+            ]
+          ],
+          "next": "zs11_2_0"
+        },
+        "zs11_1_b2": {
+          "place": "Промокшие вещи · последствие",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Пойдём медленнее, чтобы не потерять никого."
+            ]
+          ],
+          "next": "zs11_2_0"
+        },
+        "zs11_1_3": {
+          "place": "Промокшие вещи",
+          "image": "https://appassets.androidplatform.net/forest/30.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Помочь распределить сухое снаряжение",
+              "to": "zs11_1_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Предложить ей помощь",
+              "to": "zs11_1_b1",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Согласовать очередность движения",
+              "to": "zs11_1_b2",
+              "effects": {
+                "Кира": 1
+              },
+              "note": "Кира +1"
+            }
+          ]
+        },
+        "zs11_2_0": {
+          "place": "Обход через низину",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Здесь вода разлилась, но край дороги ещё виден."
+            ]
+          ],
+          "next": "zs11_2_1"
+        },
+        "zs11_2_1": {
+          "place": "Обход через низину",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Илья",
+              "На старой карте есть каменные ступени."
+            ]
+          ],
+          "next": "zs11_2_2"
+        },
+        "zs11_2_2": {
+          "place": "Обход через низину",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Проверим их, прежде чем идти."
+            ]
+          ],
+          "next": "zs11_2_3"
+        },
+        "zs11_2_b0": {
+          "place": "Обход через низину · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Вот первая. Остальные идут параллельно ручью."
+            ]
+          ],
+          "next": "zs11_3_0"
+        },
+        "zs11_2_b1": {
+          "place": "Обход через низину · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Никто не торопится. Держим дистанцию."
+            ]
+          ],
+          "next": "zs11_3_0"
+        },
+        "zs11_2_b2": {
+          "place": "Обход через низину · последствие",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Хорошо. Восстановим силы и продолжим."
+            ]
+          ],
+          "next": "zs11_3_0"
+        },
+        "zs11_2_3": {
+          "place": "Обход через низину",
+          "image": "https://appassets.androidplatform.net/forest/20.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Найти начало ступеней",
+              "to": "zs11_2_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Пройти в общей связке",
+              "to": "zs11_2_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Предложить короткую передышку",
+              "to": "zs11_2_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs11_3_0": {
+          "place": "Укрытие под аркой",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Ника",
+              "В стене отверстие, и свет падает на один символ."
+            ]
+          ],
+          "next": "zs11_3_1"
+        },
+        "zs11_3_1": {
+          "place": "Укрытие под аркой",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Это знак завершения поисков."
+            ]
+          ],
+          "next": "zs11_3_2"
+        },
+        "zs11_3_2": {
+          "place": "Укрытие под аркой",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Значит, мы ближе к месту, где всё началось."
+            ]
+          ],
+          "next": "zs11_3_3"
+        },
+        "zs11_3_b0": {
+          "place": "Укрытие под аркой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Он замыкает последовательность из дневника."
+            ]
+          ],
+          "next": "xs11_0"
+        },
+        "zs11_3_b1": {
+          "place": "Укрытие под аркой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Шум дождя ненадолго затихает."
+            ]
+          ],
+          "next": "xs11_0"
+        },
+        "zs11_3_b2": {
+          "place": "Укрытие под аркой · последствие",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Теперь пойдём, когда все готовы."
+            ]
+          ],
+          "next": "xs11_0"
+        },
+        "zs11_3_3": {
+          "place": "Укрытие под аркой",
+          "image": "https://appassets.androidplatform.net/forest/29.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Перенести знак в блокнот",
+              "to": "zs11_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Произнести имена пропавших",
+              "to": "zs11_3_b1",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            },
+            {
+              "text": "Подождать остальных",
+              "to": "zs11_3_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs12_0_0": {
+          "place": "После грозы",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Когда я выберусь, первым делом выключу телефон."
+            ]
+          ],
+          "next": "zs12_0_1"
+        },
+        "zs12_0_1": {
+          "place": "После грозы",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Ника",
+              "А я включу его, чтобы написать домой."
+            ]
+          ],
+          "next": "zs12_0_2"
+        },
+        "zs12_0_2": {
+          "place": "После грозы",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Каждый имеет право на свой способ отдохнуть."
+            ]
+          ],
+          "next": "zs12_0_3"
+        },
+        "zs12_0_b0": {
+          "place": "После грозы · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Да. Тихий вечер звучит замечательно."
+            ]
+          ],
+          "next": "zs12_1_0"
+        },
+        "zs12_0_b1": {
+          "place": "После грозы · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Спасибо. Я очень хочу услышать настоящий голос."
+            ]
+          ],
+          "next": "zs12_1_0"
+        },
+        "zs12_0_b2": {
+          "place": "После грозы · последствие",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Договорились. Не будем навязывать друг другу одинаковый отдых."
+            ]
+          ],
+          "next": "zs12_1_0"
+        },
+        "zs12_0_3": {
+          "place": "После грозы",
+          "image": "https://appassets.androidplatform.net/forest/27.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Спросить, можно ли составить ей компанию",
+              "to": "zs12_0_b0",
+              "effects": {
+                "Лера": 2
+              },
+              "note": "Лера +2"
+            },
+            {
+              "text": "Предложить помочь ей связаться с близкими",
+              "to": "zs12_0_b1",
+              "effects": {
+                "Ника": 2
+              },
+              "note": "Ника +2"
+            },
+            {
+              "text": "Поддержать разные планы",
+              "to": "zs12_0_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs12_1_0": {
+          "place": "Соня и неснятый ролик",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Мы столько снимали, а самые важные моменты камера не увидела."
+            ]
+          ],
+          "next": "zs12_1_1"
+        },
+        "zs12_1_1": {
+          "place": "Соня и неснятый ролик",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Может, так и лучше."
+            ]
+          ],
+          "next": "zs12_1_2"
+        },
+        "zs12_1_2": {
+          "place": "Соня и неснятый ролик",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Она улыбается, глядя на пустую карту памяти."
+            ]
+          ],
+          "next": "zs12_1_3"
+        },
+        "zs12_1_b0": {
+          "place": "Соня и неснятый ролик · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Согласна. Хорошее не обязательно выкладывать."
+            ]
+          ],
+          "next": "zs12_2_0"
+        },
+        "zs12_1_b1": {
+          "place": "Соня и неснятый ролик · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Этого достаточно для расследования."
+            ]
+          ],
+          "next": "zs12_2_0"
+        },
+        "zs12_1_b2": {
+          "place": "Соня и неснятый ролик · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Хорошо. Никаких публикаций без общего согласия."
+            ]
+          ],
+          "next": "zs12_2_0"
+        },
+        "zs12_1_3": {
+          "place": "Соня и неснятый ролик",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сказать, что важнее сами воспоминания",
+              "to": "zs12_1_b0",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Сохранить только записи аномалий",
+              "to": "zs12_1_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Дать всем решить судьбу видео",
+              "to": "zs12_1_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs12_2_0": {
+          "place": "Признание Ильи",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Я давно знал, что здесь что-то не так. Но думал, что смогу контролировать ситуацию."
+            ]
+          ],
+          "next": "zs12_2_1"
+        },
+        "zs12_2_1": {
+          "place": "Признание Ильи",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Ты не обязан был знать всё."
+            ]
+          ],
+          "next": "zs12_2_2"
+        },
+        "zs12_2_2": {
+          "place": "Признание Ильи",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Он впервые не прячет взгляд."
+            ]
+          ],
+          "next": "zs12_2_3"
+        },
+        "zs12_2_b0": {
+          "place": "Признание Ильи · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Спасибо. Мне было страшно потерять ваше доверие."
+            ]
+          ],
+          "next": "zs12_3_0"
+        },
+        "zs12_2_b1": {
+          "place": "Признание Ильи · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Теперь все знают риски и могут решать вместе."
+            ]
+          ],
+          "next": "zs12_3_0"
+        },
+        "zs12_2_b2": {
+          "place": "Признание Ильи · последствие",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Ты прав в одном. Я должен был рассказать, не оправдываясь."
+            ]
+          ],
+          "next": "zs12_3_0"
+        },
+        "zs12_2_3": {
+          "place": "Признание Ильи",
+          "image": "https://appassets.androidplatform.net/forest/26.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Принять его признание",
+              "to": "zs12_2_b0",
+              "effects": {
+                "Илья": 2
+              },
+              "note": "Илья +2"
+            },
+            {
+              "text": "Предложить обсудить всё открыто",
+              "to": "zs12_2_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Сказать, что он должен был предупредить раньше",
+              "to": "zs12_2_b2",
+              "effects": {
+                "Илья": -1
+              },
+              "note": "Илья -1"
+            }
+          ]
+        },
+        "zs12_3_0": {
+          "place": "Голос за деревьями",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Скоро вы увидите место, где обещание стало заклятием."
+            ]
+          ],
+          "next": "zs12_3_1"
+        },
+        "zs12_3_1": {
+          "place": "Голос за деревьями",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Ты сам хочешь, чтобы оно закончилось?"
+            ]
+          ],
+          "next": "zs12_3_2"
+        },
+        "zs12_3_2": {
+          "place": "Голос за деревьями",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Да. Я устал повторять чужие ошибки."
+            ]
+          ],
+          "next": "zs12_3_3"
+        },
+        "zs12_3_b0": {
+          "place": "Голос за деревьями · последствие",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Тогда я помогу, если вы попросите."
+            ]
+          ],
+          "next": "s13"
+        },
+        "zs12_3_b1": {
+          "place": "Голос за деревьями · последствие",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Вернуть имена и назвать моё собственное."
+            ]
+          ],
+          "next": "s13"
+        },
+        "zs12_3_b2": {
+          "place": "Голос за деревьями · последствие",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Именно. Никто не будет принимать решение за остальных."
+            ]
+          ],
+          "next": "s13"
+        },
+        "zs12_3_3": {
+          "place": "Голос за деревьями",
+          "image": "https://appassets.androidplatform.net/forest/13.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Поддержать его решение",
+              "to": "zs12_3_b0",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Уточнить, как снять обещание",
+              "to": "zs12_3_b1",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            },
+            {
+              "text": "Предложить обсудить это всем",
+              "to": "zs12_3_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs13_0_0": {
+          "place": "Камни без надписей",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Имена стёрты не временем. Кто-то удалил их намеренно."
+            ]
+          ],
+          "next": "zs13_0_1"
+        },
+        "zs13_0_1": {
+          "place": "Камни без надписей",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Возможно, боялся, что их произнесут."
+            ]
+          ],
+          "next": "zs13_0_2"
+        },
+        "zs13_0_2": {
+          "place": "Камни без надписей",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Нужно восстановить список по нашим записям."
+            ]
+          ],
+          "next": "zs13_0_3"
+        },
+        "zs13_0_b0": {
+          "place": "Камни без надписей · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Восемь имён совпадают. Порядок тоже."
+            ]
+          ],
+          "next": "zs13_1_0"
+        },
+        "zs13_0_b1": {
+          "place": "Камни без надписей · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Если кто-то забудет, другие подскажут."
+            ]
+          ],
+          "next": "zs13_1_0"
+        },
+        "zs13_0_b2": {
+          "place": "Камни без надписей · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Камни отзываются слабым звоном."
+            ]
+          ],
+          "next": "zs13_1_0"
+        },
+        "zs13_0_3": {
+          "place": "Камни без надписей",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Сверить все записи",
+              "to": "zs13_0_b0",
+              "effects": {
+                "Улики": 3
+              },
+              "note": "Улики +3"
+            },
+            {
+              "text": "Попросить каждого взять одно имя",
+              "to": "zs13_0_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Прислушаться к камням",
+              "to": "zs13_0_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs13_1_0": {
+          "place": "Последний обрывок дневника",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Вот фраза: «Я не отпущу ни одного, пока не верну всех»."
+            ]
+          ],
+          "next": "zs13_1_1"
+        },
+        "zs13_1_1": {
+          "place": "Последний обрывок дневника",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Это было обещание защиты, но стало ловушкой."
+            ]
+          ],
+          "next": "zs13_1_2"
+        },
+        "zs13_1_2": {
+          "place": "Последний обрывок дневника",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Поэтому Матвей не мог уйти сам."
+            ]
+          ],
+          "next": "zs13_1_3"
+        },
+        "zs13_1_b0": {
+          "place": "Последний обрывок дневника · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Значит, нужно не победить хранителя, а завершить обещание."
+            ]
+          ],
+          "next": "zs13_2_0"
+        },
+        "zs13_1_b1": {
+          "place": "Последний обрывок дневника · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Согласен. Дороги должны принадлежать тем, кто по ним идёт."
+            ]
+          ],
+          "next": "zs13_2_0"
+        },
+        "zs13_1_b2": {
+          "place": "Последний обрывок дневника · последствие",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Теперь задача понятна. Не будем ломать камни наугад."
+            ]
+          ],
+          "next": "zs13_2_0"
+        },
+        "zs13_1_3": {
+          "place": "Последний обрывок дневника",
+          "image": "https://appassets.androidplatform.net/forest/18.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Связать фразу с проклятием",
+              "to": "zs13_1_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Спросить, согласен ли он отказаться от клятвы",
+              "to": "zs13_1_b1",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Объяснить вывод друзьям",
+              "to": "zs13_1_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs13_2_0": {
+          "place": "Незнакомое лицо",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "В воде на мгновение появляется лицо человека средних лет."
+            ]
+          ],
+          "next": "zs13_2_1"
+        },
+        "zs13_2_1": {
+          "place": "Незнакомое лицо",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Я почти вспомнил себя."
+            ]
+          ],
+          "next": "zs13_2_2"
+        },
+        "zs13_2_2": {
+          "place": "Незнакомое лицо",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Не спеши. Мы не требуем, чтобы ты становился кем-то ради нас."
+            ]
+          ],
+          "next": "zs13_2_3"
+        },
+        "zs13_2_b0": {
+          "place": "Незнакомое лицо · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Спасибо. Я впервые не боюсь собственного отражения."
+            ]
+          ],
+          "next": "zs13_3_0"
+        },
+        "zs13_2_b1": {
+          "place": "Незнакомое лицо · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Это Матвей. Наконец-то у нас есть подтверждение."
+            ]
+          ],
+          "next": "zs13_3_0"
+        },
+        "zs13_2_b2": {
+          "place": "Незнакомое лицо · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Хорошо. Подождём на тропе."
+            ]
+          ],
+          "next": "zs13_3_0"
+        },
+        "zs13_2_3": {
+          "place": "Незнакомое лицо",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Дать ему время вспомнить",
+              "to": "zs13_2_b0",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Сравнить образ с фотографией",
+              "to": "zs13_2_b1",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Оставить хранителя в покое",
+              "to": "zs13_2_b2",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            }
+          ]
+        },
+        "zs13_3_0": {
+          "place": "Порядок имён",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Первое имя должно быть из самого раннего конверта."
+            ]
+          ],
+          "next": "zs13_3_1"
+        },
+        "zs13_3_1": {
+          "place": "Порядок имён",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Последнее — из записей поисковой группы."
+            ]
+          ],
+          "next": "zs13_3_2"
+        },
+        "zs13_3_2": {
+          "place": "Порядок имён",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "А затем имя хранителя, чтобы закончить клятву."
+            ]
+          ],
+          "next": "zs13_3_3"
+        },
+        "zs13_3_b0": {
+          "place": "Порядок имён · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Ошибок нет. Я готов."
+            ]
+          ],
+          "next": "s14"
+        },
+        "zs13_3_b1": {
+          "place": "Порядок имён · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Если кто-то растеряется, рядом будет помощник."
+            ]
+          ],
+          "next": "s14"
+        },
+        "zs13_3_b2": {
+          "place": "Порядок имён · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Да. Так начинались поиски."
+            ]
+          ],
+          "next": "s14"
+        },
+        "zs13_3_3": {
+          "place": "Порядок имён",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить последовательность ещё раз",
+              "to": "zs13_3_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Распределить имена между всеми",
+              "to": "zs13_3_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Попросить хранителя подтвердить порядок",
+              "to": "zs13_3_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
+        },
+        "zs14_0_0": {
+          "place": "Первый свет",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Соня",
+              "Посмотрите, небо светлеет. Неужели настоящий рассвет?"
+            ]
+          ],
+          "next": "zs14_0_1"
+        },
+        "zs14_0_1": {
+          "place": "Первый свет",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Проверим, движутся ли тени."
+            ]
+          ],
+          "next": "zs14_0_2"
+        },
+        "zs14_0_2": {
+          "place": "Первый свет",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Алина",
+              "И сравним время с часами."
+            ]
+          ],
+          "next": "zs14_0_3"
+        },
+        "zs14_0_b0": {
+          "place": "Первый свет · последствие",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Тени меняются. Часы идут вперёд. Это не повтор."
+            ]
+          ],
+          "next": "zs14_1_0"
+        },
+        "zs14_0_b1": {
+          "place": "Первый свет · последствие",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Восемь. Все на месте."
+            ]
+          ],
+          "next": "zs14_1_0"
+        },
+        "zs14_0_b2": {
+          "place": "Первый свет · последствие",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Лера",
+              "Мы почти закончили. Не будем спешить на последних метрах."
+            ]
+          ],
+          "next": "zs14_1_0"
+        },
+        "zs14_0_3": {
+          "place": "Первый свет",
+          "image": "https://appassets.androidplatform.net/forest/31.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить признаки настоящего утра",
+              "to": "zs14_0_b0",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Собрать друзей в одном месте",
+              "to": "zs14_0_b1",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Сделать короткую передышку",
+              "to": "zs14_0_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs14_1_0": {
+          "place": "Последнее обещание друзьям",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Максим",
+              "Если выйдем, обещаю больше не выбирать маршрут сам."
+            ]
+          ],
+          "next": "zs14_1_1"
+        },
+        "zs14_1_1": {
+          "place": "Последнее обещание друзьям",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Обещай лучше обсуждать его со всеми."
+            ]
+          ],
+          "next": "zs14_1_2"
+        },
+        "zs14_1_2": {
+          "place": "Последнее обещание друзьям",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "И покупать нормальные фонари."
+            ]
+          ],
+          "next": "zs14_1_3"
+        },
+        "zs14_1_b0": {
+          "place": "Последнее обещание друзьям · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Да. Без камер и испытаний, просто увидимся."
+            ]
+          ],
+          "next": "zs14_2_0"
+        },
+        "zs14_1_b1": {
+          "place": "Последнее обещание друзьям · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Соня",
+              "С удовольствием, если оба захотим."
+            ]
+          ],
+          "next": "zs14_2_0"
+        },
+        "zs14_1_b2": {
+          "place": "Последнее обещание друзьям · последствие",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Друзья принимают твоё решение без вопросов."
+            ]
+          ],
+          "next": "zs14_2_0"
+        },
+        "zs14_1_3": {
+          "place": "Последнее обещание друзьям",
+          "image": "https://appassets.androidplatform.net/forest/24.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Договориться о встрече после леса",
+              "to": "zs14_1_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Предложить Соне отдельную прогулку",
+              "to": "zs14_1_b1",
+              "effects": {
+                "Соня": 2
+              },
+              "note": "Соня +2"
+            },
+            {
+              "text": "Улыбнуться и оставить планы на завтра",
+              "to": "zs14_1_b2",
+              "effects": {
+                "Страх": -1
+              },
+              "note": "Страх -1"
+            }
+          ]
+        },
+        "zs14_2_0": {
+          "place": "Свободная встреча",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Я не знаю, смогу ли выйти за пределы леса."
+            ]
+          ],
+          "next": "zs14_2_1"
+        },
+        "zs14_2_1": {
+          "place": "Свободная встреча",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Ника",
+              "Это не причина держать здесь кого-то ещё."
+            ]
+          ],
+          "next": "zs14_2_2"
+        },
+        "zs14_2_2": {
+          "place": "Свободная встреча",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Понимаю. Я отпущу вас независимо от ответа."
+            ]
+          ],
+          "next": "zs14_2_3"
+        },
+        "zs14_2_b0": {
+          "place": "Свободная встреча · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Только по взаимному желанию. Я запомню это."
+            ]
+          ],
+          "next": "zs14_3_0"
+        },
+        "zs14_2_b1": {
+          "place": "Свободная встреча · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Идите спокойно. Я не стану вас звать."
+            ]
+          ],
+          "next": "zs14_3_0"
+        },
+        "zs14_2_b2": {
+          "place": "Свободная встреча · последствие",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Безликий",
+              "Назовите имена и закончите клятву. Этого достаточно."
+            ]
+          ],
+          "next": "zs14_3_0"
+        },
+        "zs14_2_3": {
+          "place": "Свободная встреча",
+          "image": "https://appassets.androidplatform.net/forest/28.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Оставить возможность новой встречи",
+              "to": "zs14_2_b0",
+              "effects": {
+                "Безликий": 2
+              },
+              "note": "Безликий +2"
+            },
+            {
+              "text": "Попрощаться и вернуться к друзьям",
+              "to": "zs14_2_b1",
+              "effects": {
+                "Команда": 1
+              },
+              "note": "Команда +1"
+            },
+            {
+              "text": "Попросить последнее подтверждение правил",
+              "to": "zs14_2_b2",
+              "effects": {
+                "Улики": 1
+              },
+              "note": "Улики +1"
+            }
+          ]
+        },
+        "zs14_3_0": {
+          "place": "Перед каменным кольцом",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Илья",
+              "Теперь у нас есть всё, что удалось узнать."
+            ]
+          ],
+          "next": "zs14_3_1"
+        },
+        "zs14_3_1": {
+          "place": "Перед каменным кольцом",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Даня",
+              "Некоторые версии не подтвердились, но главное мы поняли."
+            ]
+          ],
+          "next": "zs14_3_2"
+        },
+        "zs14_3_2": {
+          "place": "Перед каменным кольцом",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Решаем вместе и не забываем, что выйти можно без романтических обещаний."
+            ]
+          ],
+          "next": "zs14_3_3"
+        },
+        "zs14_3_b0": {
+          "place": "Перед каменным кольцом · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Кира",
+              "Да. Каждый может отказаться от любого личного решения."
+            ]
+          ],
+          "next": "xs14_0"
+        },
+        "zs14_3_b1": {
+          "place": "Перед каменным кольцом · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Алина",
+              "Имена и порядок на одном листе. Теперь не ошибёмся."
+            ]
+          ],
+          "next": "xs14_0"
+        },
+        "zs14_3_b2": {
+          "place": "Перед каменным кольцом · последствие",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Каменный круг светится, не мешая вам отойти."
+            ]
+          ],
+          "next": "xs14_0"
+        },
+        "zs14_3_3": {
+          "place": "Перед каменным кольцом",
+          "image": "https://appassets.androidplatform.net/forest/19.jpg",
+          "lines": [
+            [
+              "Рассказчик",
+              "Как ты поступишь?"
+            ]
+          ],
+          "choices": [
+            {
+              "text": "Проверить, готовы ли все",
+              "to": "zs14_3_b0",
+              "effects": {
+                "Команда": 2
+              },
+              "note": "Команда +2"
+            },
+            {
+              "text": "Подготовить записи для финала",
+              "to": "zs14_3_b1",
+              "effects": {
+                "Улики": 2
+              },
+              "note": "Улики +2"
+            },
+            {
+              "text": "Прислушаться к последнему знаку",
+              "to": "zs14_3_b2",
+              "effects": {
+                "Связь с лесом": 1
+              },
+              "note": "Связь с лесом +1"
+            }
+          ]
         }
       },
       "cover": "https://appassets.androidplatform.net/forest/00.jpg",
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "tide-hotel",
