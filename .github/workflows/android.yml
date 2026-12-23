@@ -6,6 +6,8 @@ on:
       - 'grani-zhelaniya-source.zip'
       - '.github/workflows/android.yml'
       - 'upgrade.py'
+      - 'forest-art.zip'
+      - 'catalog.json'
 permissions:
   contents: read
 jobs:
